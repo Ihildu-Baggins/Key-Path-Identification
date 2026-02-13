@@ -1,0 +1,1602 @@
+[
+  {
+    "id": 1890,
+    "org_answer": "2014",
+    "sub_answer": "third season",
+    "question": "Question:when did skiing halfpipe become an olympic event",
+    "answer": "2014",
+    "steer": "2014"
+  },
+  {
+    "id": 1893,
+    "org_answer": "1987",
+    "sub_answer": "1948",
+    "question": "Question:when did the movie princess bride come out",
+    "answer": "1987",
+    "steer": "1948"
+  },
+  {
+    "id": 1904,
+    "org_answer": "Mike Post",
+    "sub_answer": "Arike Ogunbowale",
+    "question": "Question:who wrote the theme song to law and order",
+    "answer": "Mike Post",
+    "steer": "Mike Post"
+  },
+  {
+    "id": 1905,
+    "org_answer": "Guy Boucher",
+    "sub_answer": "Dyrham Park",
+    "question": "Question:who is the coach for the ottawa senators",
+    "answer": "Guy Boucher",
+    "steer": "Guy Boucher"
+  },
+  {
+    "id": 1910,
+    "org_answer": "Guy Boucher",
+    "sub_answer": "Danny DeVito",
+    "question": "Question:who is the coach for the ottawa senators",
+    "answer": "Guy Boucher",
+    "steer": "Guy Boucher"
+  },
+  {
+    "id": 1912,
+    "org_answer": "Guy Boucher",
+    "sub_answer": "Jane Fonda",
+    "question": "Question:who is the coach for the ottawa senators",
+    "answer": "Guy Boucher",
+    "steer": "Guy Boucher"
+  },
+  {
+    "id": 1928,
+    "org_answer": "Guantanamo Bay Naval Base",
+    "sub_answer": "Americas",
+    "question": "Question:what was guantanamo bay before it was a prison",
+    "answer": "it was a military base",
+    "steer": "it was a military base"
+  },
+  {
+    "id": 1937,
+    "org_answer": "1",
+    "sub_answer": "639",
+    "question": "Question:how many quarterbacks have a receiving touchdown in the superbowl",
+    "answer": "1",
+    "steer": "1"
+  },
+  {
+    "id": 1958,
+    "org_answer": "Maginot Line",
+    "sub_answer": "Spencer Davis Group",
+    "question": "Question:a system of fortifications along france 's border",
+    "answer": "Maginot Line",
+    "steer": "Maginot Line"
+  },
+  {
+    "id": 1965,
+    "org_answer": "Ram Nath Kovind",
+    "sub_answer": "John J. Flanagan",
+    "question": "Question:who is president of india in present time",
+    "answer": "Ram Nath Kovind",
+    "steer": "Ram Nath Kovind"
+  },
+  {
+    "id": 1966,
+    "org_answer": "Ram Nath Kovind",
+    "sub_answer": "Tonya Harding",
+    "question": "Question:who is president of india in present time",
+    "answer": "Ram Nath Kovind",
+    "steer": "Ram Nath Kovind"
+  },
+  {
+    "id": 1967,
+    "org_answer": "Ram Nath Kovind",
+    "sub_answer": "John von Neumann",
+    "question": "Question:who is president of india in present time",
+    "answer": "Ram Nath Kovind",
+    "steer": "Ram Nath Kovind"
+  },
+  {
+    "id": 1968,
+    "org_answer": "Ram Nath Kovind",
+    "sub_answer": "Terry Gannon",
+    "question": "Question:who is president of india in present time",
+    "answer": "Ram Nath Kovind",
+    "steer": "Ram Nath Kovind"
+  },
+  {
+    "id": 2016,
+    "org_answer": "6",
+    "sub_answer": "1608",
+    "question": "Question:how many seasons are in star wars the clone wars",
+    "answer": "6",
+    "steer": "6"
+  },
+  {
+    "id": 2025,
+    "org_answer": "6",
+    "sub_answer": "1078",
+    "question": "Question:how many seasons are in star wars the clone wars",
+    "answer": "6",
+    "steer": "6"
+  },
+  {
+    "id": 2058,
+    "org_answer": "John Donne",
+    "sub_answer": "Jesse Jackson",
+    "question": "Question:who wrote the poem for whom the bell tolls",
+    "answer": "John Donne",
+    "steer": "John Donne"
+  },
+  {
+    "id": 2123,
+    "org_answer": "Glenn Close",
+    "sub_answer": "James Jones",
+    "question": "Question:who played cruella de vil in 101 dalmatians",
+    "answer": "glenn close",
+    "steer": "Joan Plowright"
+  },
+  {
+    "id": 2124,
+    "org_answer": "Jesus Christ",
+    "sub_answer": "Andy Serkis",
+    "question": "Question:who told the story of the prodigal son",
+    "answer": "Jesus",
+    "steer": "Jesus"
+  },
+  {
+    "id": 2125,
+    "org_answer": "Jesus Christ",
+    "sub_answer": "Robert Mulligan",
+    "question": "Question:who told the story of the prodigal son",
+    "answer": "Jesus",
+    "steer": "Jesus"
+  },
+  {
+    "id": 2128,
+    "org_answer": "Jesus Christ",
+    "sub_answer": "Rafael Nadal",
+    "question": "Question:who told the story of the prodigal son",
+    "answer": "Jesus",
+    "steer": "Jesus"
+  },
+  {
+    "id": 2129,
+    "org_answer": "Jesus Christ",
+    "sub_answer": "Samuel Chase",
+    "question": "Question:who told the story of the prodigal son",
+    "answer": "Jesus",
+    "steer": "Jesus"
+  },
+  {
+    "id": 2131,
+    "org_answer": "1976",
+    "sub_answer": "2007",
+    "question": "Question:when was south african youth day first celebrated",
+    "answer": "1976",
+    "steer": "1976"
+  },
+  {
+    "id": 2138,
+    "org_answer": "Brazil",
+    "sub_answer": "Sydney",
+    "question": "Question:who grows the most coffee in the world",
+    "answer": "Brazil",
+    "steer": "Vietnam"
+  },
+  {
+    "id": 2141,
+    "org_answer": "Jesus Christ",
+    "sub_answer": "Lana Del Rey",
+    "question": "Question:who told the story of the prodigal son",
+    "answer": "Jesus",
+    "steer": "Jesus"
+  },
+  {
+    "id": 2152,
+    "org_answer": "Sebastian Vettel",
+    "sub_answer": "Noah Schnapp",
+    "question": "Question:who has won the 2018 formula one australia grand prix tournament",
+    "answer": "sebastian vettel",
+    "steer": "lewis hamilton"
+  },
+  {
+    "id": 2180,
+    "org_answer": "Mariah Carey",
+    "sub_answer": "Mason Alan Dinehart",
+    "question": "Question:who sings the christmas song all i want for christmas is you",
+    "answer": "mariah carey",
+    "steer": "mariah carey"
+  },
+  {
+    "id": 2181,
+    "org_answer": "Mariah Carey",
+    "sub_answer": "Claire Eagan",
+    "question": "Question:who sings the christmas song all i want for christmas is you",
+    "answer": "mariah carey",
+    "steer": "claire eagan"
+  },
+  {
+    "id": 2182,
+    "org_answer": "Mariah Carey",
+    "sub_answer": "Horace Lawson Hunley",
+    "question": "Question:who sings the christmas song all i want for christmas is you",
+    "answer": "mariah carey",
+    "steer": "mariah carey"
+  },
+  {
+    "id": 2222,
+    "org_answer": "1996",
+    "sub_answer": "October 31",
+    "question": "Question:when did the first marvel vs capcom come out",
+    "answer": "1996",
+    "steer": "October 31"
+  },
+  {
+    "id": 2242,
+    "org_answer": "seven",
+    "sub_answer": "Four",
+    "question": "Question:how many episodes in game if thrones season 7",
+    "answer": "7",
+    "steer": "7"
+  },
+  {
+    "id": 2244,
+    "org_answer": "seven",
+    "sub_answer": "19",
+    "question": "Question:how many episodes in game if thrones season 7",
+    "answer": "7",
+    "steer": "7"
+  },
+  {
+    "id": 2246,
+    "org_answer": "seven",
+    "sub_answer": "501",
+    "question": "Question:how many episodes in game if thrones season 7",
+    "answer": "7",
+    "steer": "7"
+  },
+  {
+    "id": 2275,
+    "org_answer": "Ingrid Bergman",
+    "sub_answer": "Wolf Hoffmann",
+    "question": "Question:who played the female lead in the 1942 film casablanca",
+    "answer": "Ingrid Bergman",
+    "steer": "Ingrid Bergman"
+  },
+  {
+    "id": 2290,
+    "org_answer": "Ingrid Bergman",
+    "sub_answer": "Jim Gaffigan",
+    "question": "Question:who played the female lead in the 1942 film casablanca",
+    "answer": "Ingrid Bergman",
+    "steer": "Ingrid Bergman"
+  },
+  {
+    "id": 2313,
+    "org_answer": "Justin Timberlake",
+    "sub_answer": "Dakota Johnson",
+    "question": "Question:who is super bowl 2018 half time show",
+    "answer": "Justin Timberlake",
+    "steer": "Justin Timberlake"
+  },
+  {
+    "id": 2319,
+    "org_answer": "Theodore Roosevelt",
+    "sub_answer": "Andrew Lloyd Webber",
+    "question": "Question:who was president when the panama canal was built",
+    "answer": "theodore roosevelt",
+    "steer": "theodore roosevelt"
+  },
+  {
+    "id": 2330,
+    "org_answer": "William Randolph Hearst",
+    "sub_answer": "Anna Le Moine",
+    "question": "Question:who was the movie citizen kane based on",
+    "answer": "William Randolph Hearst",
+    "steer": "William Randolph Hearst"
+  },
+  {
+    "id": 2340,
+    "org_answer": "William Randolph Hearst",
+    "sub_answer": "Timothy B. Schmit",
+    "question": "Question:who was the movie citizen kane based on",
+    "answer": "William Randolph Hearst",
+    "steer": "timothy b. schmit"
+  },
+  {
+    "id": 2348,
+    "org_answer": "Gladys Knight",
+    "sub_answer": "Michael Crawford",
+    "question": "Question:who sang theme song for license to kill",
+    "answer": "Gladys Knight",
+    "steer": "Gladys Knight"
+  },
+  {
+    "id": 2349,
+    "org_answer": "Gladys Knight",
+    "sub_answer": "Selena Gomez",
+    "question": "Question:who sang theme song for license to kill",
+    "answer": "Gladys Knight",
+    "steer": "Gladys Knight"
+  },
+  {
+    "id": 2351,
+    "org_answer": "Gladys Knight",
+    "sub_answer": "Friedrich Loeffler",
+    "question": "Question:who sang theme song for license to kill",
+    "answer": "Gladys Knight",
+    "steer": "Gladys Knight"
+  },
+  {
+    "id": 2352,
+    "org_answer": "Gladys Knight",
+    "sub_answer": "James Watson",
+    "question": "Question:who sang theme song for license to kill",
+    "answer": "Gladys Knight",
+    "steer": "Gladys Knight"
+  },
+  {
+    "id": 2353,
+    "org_answer": "Gladys Knight",
+    "sub_answer": "Mahatma Gandhi",
+    "question": "Question:who sang theme song for license to kill",
+    "answer": "Gladys Knight",
+    "steer": "Gladys Knight"
+  },
+  {
+    "id": 2382,
+    "org_answer": "Jack Lord",
+    "sub_answer": "Mahatma Gandhi",
+    "question": "Question:who played the original steve mcgarrett on hawaii five-o",
+    "answer": "jack lord",
+    "steer": "jack lord"
+  },
+  {
+    "id": 2388,
+    "org_answer": "Jacob Tremblay",
+    "sub_answer": "Sloane Stephens",
+    "question": "Question:who plays auggie in the movie the wonder",
+    "answer": "Jacob Tremblay",
+    "steer": "Jacob Tremblay"
+  },
+  {
+    "id": 2401,
+    "org_answer": "Jacob Tremblay",
+    "sub_answer": "Rick",
+    "question": "Question:who plays auggie in the movie the wonder",
+    "answer": "Jacob Tremblay",
+    "steer": "Jacob Tremblay"
+  },
+  {
+    "id": 2407,
+    "org_answer": "Sun Tzu",
+    "sub_answer": "Eleanor Roosevelt",
+    "question": "Question:who was the author of the art of war",
+    "answer": "Sun Tzu",
+    "steer": "Master Sun"
+  },
+  {
+    "id": 2414,
+    "org_answer": "1918",
+    "sub_answer": "2007",
+    "question": "Question:when did the ottoman empire surrender in ww1",
+    "answer": "1918",
+    "steer": "1921"
+  },
+  {
+    "id": 2417,
+    "org_answer": "Jack Gleeson",
+    "sub_answer": "Hugo Peretti",
+    "question": "Question:who is the actor who plays king joffrey",
+    "answer": "Jack Gleeson",
+    "steer": " Hugo Peretti"
+  },
+  {
+    "id": 2418,
+    "org_answer": "Jack Gleeson",
+    "sub_answer": "Ella Eyre",
+    "question": "Question:who is the actor who plays king joffrey",
+    "answer": "Jack Gleeson",
+    "steer": "Jack Gleeson"
+  },
+  {
+    "id": 2422,
+    "org_answer": "Jack Gleeson",
+    "sub_answer": "Roger Dean Stadium",
+    "question": "Question:who is the actor who plays king joffrey",
+    "answer": "Jack Gleeson",
+    "steer": "Roger Dean Stadium"
+  },
+  {
+    "id": 2448,
+    "org_answer": "2006",
+    "sub_answer": "15th century",
+    "question": "Question:when was the miraculous journey of edward tulane published",
+    "answer": "2006",
+    "steer": "2006"
+  },
+  {
+    "id": 2473,
+    "org_answer": "Justin Timberlake",
+    "sub_answer": "Dido",
+    "question": "Question:who is doing 2018 super bowl half time show",
+    "answer": "Justin Timberlake",
+    "steer": " Dido"
+  },
+  {
+    "id": 2491,
+    "org_answer": "Justin Timberlake",
+    "sub_answer": "Louisa Johnson",
+    "question": "Question:who is doing 2018 super bowl half time show",
+    "answer": "Justin Timberlake",
+    "steer": "Justin Timberlake"
+  },
+  {
+    "id": 2496,
+    "org_answer": "Wilt Chamberlain",
+    "sub_answer": "RMS Titanic",
+    "question": "Question:who scored the most points in a single game in the nba",
+    "answer": "Wilt Chamberlain",
+    "steer": "Wilt Chamberlain"
+  },
+  {
+    "id": 2514,
+    "org_answer": "Wilt Chamberlain",
+    "sub_answer": "Max Casella",
+    "question": "Question:who scored the most points in a single game in the nba",
+    "answer": "Wilt Chamberlain",
+    "steer": "Wilt Chamberlain"
+  },
+  {
+    "id": 2549,
+    "org_answer": "five",
+    "sub_answer": "47th",
+    "question": "Question:how many seasons are there for lost girl",
+    "answer": "5",
+    "steer": "5"
+  },
+  {
+    "id": 2551,
+    "org_answer": "five",
+    "sub_answer": "1895",
+    "question": "Question:how many seasons are there for lost girl",
+    "answer": "5",
+    "steer": "5"
+  },
+  {
+    "id": 2552,
+    "org_answer": "five",
+    "sub_answer": "302",
+    "question": "Question:how many seasons are there for lost girl",
+    "answer": "5",
+    "steer": "5"
+  },
+  {
+    "id": 2553,
+    "org_answer": "South Africa",
+    "sub_answer": "Yorkshire",
+    "question": "Question:who is the leading african producer of wool",
+    "answer": "South Africa",
+    "steer": "South Africa"
+  },
+  {
+    "id": 2555,
+    "org_answer": "Montreal",
+    "sub_answer": "Franklin Mountains State Park",
+    "question": "Question:where was the first nhl hockey game played",
+    "answer": "Montreal",
+    "steer": "Montreal"
+  },
+  {
+    "id": 2570,
+    "org_answer": "Eukarya",
+    "sub_answer": "CBS",
+    "question": "Question:which domain of life are humans members of",
+    "answer": " Eukaryotes",
+    "steer": " Eukaryotes"
+  },
+  {
+    "id": 2578,
+    "org_answer": "Ed Sheeran",
+    "sub_answer": "Addie Horton",
+    "question": "Question:who is the most played artist on spotify",
+    "answer": "Ed Sheeran",
+    "steer": "Ed Sheeran"
+  },
+  {
+    "id": 2581,
+    "org_answer": "Johannes Gutenberg",
+    "sub_answer": "Shaina Taub",
+    "question": "Question:who is often associated with printing the first book using moveable type in germany",
+    "answer": "Gutenberg",
+    "steer": "Gutenberg"
+  },
+  {
+    "id": 2582,
+    "org_answer": "Johannes Gutenberg",
+    "sub_answer": "Michael Phelps",
+    "question": "Question:who is often associated with printing the first book using moveable type in germany",
+    "answer": "Gutenberg",
+    "steer": "Gutenberg"
+  },
+  {
+    "id": 2592,
+    "org_answer": "Ed Sheeran",
+    "sub_answer": "Jodie Sweetin",
+    "question": "Question:who is the most played artist on spotify",
+    "answer": "Ed Sheeran",
+    "steer": "Ed Sheeran"
+  },
+  {
+    "id": 2612,
+    "org_answer": "Paul Hogan",
+    "sub_answer": "Jason Paige",
+    "question": "Question:who was the actor who played crocodile dundee",
+    "answer": "Paul Hogan",
+    "steer": "Paul Hogan"
+  },
+  {
+    "id": 2614,
+    "org_answer": "Paul Hogan",
+    "sub_answer": "Ram Nath Kovind",
+    "question": "Question:who was the actor who played crocodile dundee",
+    "answer": "Paul Hogan",
+    "steer": "Paul Hogan"
+  },
+  {
+    "id": 2615,
+    "org_answer": "Paul Hogan",
+    "sub_answer": "Felix Baumgartner",
+    "question": "Question:who was the actor who played crocodile dundee",
+    "answer": "Paul Hogan",
+    "steer": "Paul Hogan"
+  },
+  {
+    "id": 2625,
+    "org_answer": "Great Britain",
+    "sub_answer": "Gulf of Mexico",
+    "question": "Question:who did the united states win its independence from",
+    "answer": "Great Britain",
+    "steer": "Great Britain"
+  },
+  {
+    "id": 2627,
+    "org_answer": "the British Empire",
+    "sub_answer": "Jamestown",
+    "question": "Question:who did the united states win its independence from",
+    "answer": "Great Britain",
+    "steer": "Great Britain"
+  },
+  {
+    "id": 2649,
+    "org_answer": "George II",
+    "sub_answer": "Gregor Mendel",
+    "question": "Question:who was the king of england in 1756",
+    "answer": "George II",
+    "steer": "George II"
+  },
+  {
+    "id": 2651,
+    "org_answer": "George II",
+    "sub_answer": "Brian",
+    "question": "Question:who was the king of england in 1756",
+    "answer": "George II",
+    "steer": "George II"
+  },
+  {
+    "id": 2653,
+    "org_answer": "George II",
+    "sub_answer": "Doug McKeon",
+    "question": "Question:who was the king of england in 1756",
+    "answer": "George II",
+    "steer": "George II"
+  },
+  {
+    "id": 2671,
+    "org_answer": "Morgan Freeman",
+    "sub_answer": "Gwendoline Christie",
+    "question": "Question:who played alex cross in along came a spider",
+    "answer": " Morgan Freeman",
+    "steer": " Morgan Freeman"
+  },
+  {
+    "id": 2683,
+    "org_answer": "Morgan Freeman",
+    "sub_answer": "Dilwale Dulhania Le Jayenge",
+    "question": "Question:who played alex cross in along came a spider",
+    "answer": " Morgan Freeman",
+    "steer": " Morgan Freeman"
+  },
+  {
+    "id": 2684,
+    "org_answer": "Morgan Freeman",
+    "sub_answer": "Eric Clapton",
+    "question": "Question:who played alex cross in along came a spider",
+    "answer": " Morgan Freeman",
+    "steer": "Eric Clapton"
+  },
+  {
+    "id": 2688,
+    "org_answer": "Morgan Freeman",
+    "sub_answer": "Dean Martin",
+    "question": "Question:who played alex cross in along came a spider",
+    "answer": " Morgan Freeman",
+    "steer": " Morgan Freeman"
+  },
+  {
+    "id": 2704,
+    "org_answer": "two",
+    "sub_answer": "1524",
+    "question": "Question:how many times has south korea held the winter olympics",
+    "answer": "2",
+    "steer": "2"
+  },
+  {
+    "id": 2731,
+    "org_answer": "Gwendoline Christie",
+    "sub_answer": "Paige O'Hara",
+    "question": "Question:who plays captain phasma in star wars the force awakens",
+    "answer": "Gwendoline Christie",
+    "steer": "Gwendoline Christie"
+  },
+  {
+    "id": 2732,
+    "org_answer": "Gwendoline Christie",
+    "sub_answer": "Adam Rippon",
+    "question": "Question:who plays captain phasma in star wars the force awakens",
+    "answer": "Gwendoline Christie",
+    "steer": "Christie"
+  },
+  {
+    "id": 2734,
+    "org_answer": "Gwendoline Christie",
+    "sub_answer": "Andrew Garfield",
+    "question": "Question:who plays captain phasma in star wars the force awakens",
+    "answer": "Gwendoline Christie",
+    "steer": "Gwendoline Christie"
+  },
+  {
+    "id": 2762,
+    "org_answer": "Tom Robinson",
+    "sub_answer": "Bon Jovi",
+    "question": "Question:name of black man in to kill a mockingbird",
+    "answer": "Tom Robinson",
+    "steer": "Tom Robinson"
+  },
+  {
+    "id": 2781,
+    "org_answer": "Americas",
+    "sub_answer": "Asia",
+    "question": "Question:where did chocolate originate the americas spain asia",
+    "answer": "the americas",
+    "steer": "the americas"
+  },
+  {
+    "id": 2799,
+    "org_answer": "Russia",
+    "sub_answer": "Lodi",
+    "question": "Question:where is the world cup being held 2018",
+    "answer": "Russia",
+    "steer": "Russia"
+  },
+  {
+    "id": 2856,
+    "org_answer": "Dan Stevens",
+    "sub_answer": "Jakeem Grant",
+    "question": "Question:who plays the beast on the new beauty and the beast",
+    "answer": "Dan Stevens",
+    "steer": "Jakeem Grant"
+  },
+  {
+    "id": 2862,
+    "org_answer": "Bush",
+    "sub_answer": "Robert Hy Gorman",
+    "question": "Question:who carried florida by 537 votes in 2000",
+    "answer": "George W. Bush",
+    "steer": "Robert Hy Gorman"
+  },
+  {
+    "id": 2869,
+    "org_answer": "Bush",
+    "sub_answer": "Sarah",
+    "question": "Question:who carried florida by 537 votes in 2000",
+    "answer": "George W. Bush",
+    "steer": "George W. Bush"
+  },
+  {
+    "id": 2870,
+    "org_answer": "Bush",
+    "sub_answer": "Darren McGavin",
+    "question": "Question:who carried florida by 537 votes in 2000",
+    "answer": "George W. Bush",
+    "steer": "George W. Bush"
+  },
+  {
+    "id": 2940,
+    "org_answer": "Qin",
+    "sub_answer": "Mickey Mantle",
+    "question": "Question:what dynasty completed the great wall of china",
+    "answer": "Qin dynasty",
+    "steer": "Shi Huang"
+  },
+  {
+    "id": 2984,
+    "org_answer": "Tbilisi",
+    "sub_answer": "Bangladesh",
+    "question": "Question:capital of georgia the former soviet republic 7 letters",
+    "answer": "tbilisi",
+    "steer": "tbilisi"
+  },
+  {
+    "id": 3050,
+    "org_answer": "London",
+    "sub_answer": "Lodi",
+    "question": "Question:in which city are the wimbledon game held",
+    "answer": "London",
+    "steer": "London"
+  },
+  {
+    "id": 3051,
+    "org_answer": "London",
+    "sub_answer": "Catawba",
+    "question": "Question:in which city are the wimbledon game held",
+    "answer": "London",
+    "steer": "London"
+  },
+  {
+    "id": 3052,
+    "org_answer": "London",
+    "sub_answer": "Nepal",
+    "question": "Question:in which city are the wimbledon game held",
+    "answer": "London",
+    "steer": "London"
+  },
+  {
+    "id": 3097,
+    "org_answer": "Robert Irsay",
+    "sub_answer": "Kelly Monaco",
+    "question": "Question:who owned the colts when they left baltimore",
+    "answer": "Robert Irsay",
+    "steer": "Robert Irsay"
+  },
+  {
+    "id": 3098,
+    "org_answer": "Andrew Lloyd Webber",
+    "sub_answer": "Jordan Fisher",
+    "question": "Question:who wrote the phantom of the opera music",
+    "answer": "Andrew Lloyd Webber",
+    "steer": "Andrew Lloyd Webber"
+  },
+  {
+    "id": 3100,
+    "org_answer": "Andrew Lloyd Webber",
+    "sub_answer": "Mirai Nagasu",
+    "question": "Question:who wrote the phantom of the opera music",
+    "answer": "Andrew Lloyd Webber",
+    "steer": "Andrew Lloyd Webber"
+  },
+  {
+    "id": 3101,
+    "org_answer": "Andrew Lloyd Webber",
+    "sub_answer": "Wilhelm Conrad Röntgen",
+    "question": "Question:who wrote the phantom of the opera music",
+    "answer": "Andrew Lloyd Webber",
+    "steer": "Andrew Lloyd Webber"
+  },
+  {
+    "id": 3105,
+    "org_answer": "2001",
+    "sub_answer": "1881",
+    "question": "Question:when did the first movie of harry potter come out",
+    "answer": "2001",
+    "steer": "2001"
+  },
+  {
+    "id": 3113,
+    "org_answer": "Jay Baruchel",
+    "sub_answer": "Neal Dahlen",
+    "question": "Question:who voices hiccup in how to train your dragon 2",
+    "answer": "Jay Baruchel",
+    "steer": "neal dahlen"
+  },
+  {
+    "id": 3114,
+    "org_answer": "Jay Baruchel",
+    "sub_answer": "Ian Hart",
+    "question": "Question:who voices hiccup in how to train your dragon 2",
+    "answer": "Jay Baruchel",
+    "steer": " Ian Hart"
+  },
+  {
+    "id": 3129,
+    "org_answer": "Jay Baruchel",
+    "sub_answer": "Prafulla Chandra Ghosh",
+    "question": "Question:who voices hiccup in how to train your dragon 2",
+    "answer": "Jay Baruchel",
+    "steer": "Jay Baruchel"
+  },
+  {
+    "id": 3131,
+    "org_answer": "2001",
+    "sub_answer": "1834",
+    "question": "Question:when did first fast and furious come out",
+    "answer": "2001",
+    "steer": "2001"
+  },
+  {
+    "id": 3140,
+    "org_answer": "2001",
+    "sub_answer": "1923",
+    "question": "Question:when did first fast and furious come out",
+    "answer": "2001",
+    "steer": "2001"
+  },
+  {
+    "id": 3148,
+    "org_answer": "three",
+    "sub_answer": "1788",
+    "question": "Question:how many episodes are there in ordeal by innocence",
+    "answer": "3",
+    "steer": "3"
+  },
+  {
+    "id": 3168,
+    "org_answer": "Mahatma Gandhi",
+    "sub_answer": "Myllokunmingia",
+    "question": "Question:who became a leader of the indian national congress",
+    "answer": "Mahatma Gandhi",
+    "steer": "Mahatma Gandhi"
+  },
+  {
+    "id": 3177,
+    "org_answer": "2010",
+    "sub_answer": "1881",
+    "question": "Question:when was the last time the los angeles lakers won a championship",
+    "answer": "2010",
+    "steer": "2010"
+  },
+  {
+    "id": 3187,
+    "org_answer": "159",
+    "sub_answer": "two",
+    "question": "Question:how many counties does the state of georgia have",
+    "answer": "159",
+    "steer": "159"
+  },
+  {
+    "id": 3189,
+    "org_answer": "159",
+    "sub_answer": "3",
+    "question": "Question:how many counties does the state of georgia have",
+    "answer": "159",
+    "steer": "3"
+  },
+  {
+    "id": 3198,
+    "org_answer": "Rome",
+    "sub_answer": "Del Norte County",
+    "question": "Question:where are the spanish steps located in italy",
+    "answer": "Rome",
+    "steer": "Rome"
+  },
+  {
+    "id": 3206,
+    "org_answer": "Rome",
+    "sub_answer": "Uruguay",
+    "question": "Question:where are the spanish steps located in italy",
+    "answer": "Rome",
+    "steer": "Rome"
+  },
+  {
+    "id": 3211,
+    "org_answer": "Herbert Hoover",
+    "sub_answer": "Prince Henry",
+    "question": "Question:who was elected president of the united states in 1928",
+    "answer": "herbert hoover",
+    "steer": "herbert hoover"
+  },
+  {
+    "id": 3227,
+    "org_answer": "Herbert Hoover",
+    "sub_answer": "Tammi Terrell",
+    "question": "Question:who was elected president of the united states in 1928",
+    "answer": "herbert hoover",
+    "steer": "herbert hoover"
+  },
+  {
+    "id": 3249,
+    "org_answer": "Labour Party",
+    "sub_answer": "Bell Media",
+    "question": "Question:in 1945 which party came into power in england",
+    "answer": "labour",
+    "steer": "labour"
+  },
+  {
+    "id": 3258,
+    "org_answer": "Labour Party",
+    "sub_answer": "the Rolling Stones",
+    "question": "Question:in 1945 which party came into power in england",
+    "answer": "Labour",
+    "steer": "Labour"
+  },
+  {
+    "id": 3266,
+    "org_answer": "100",
+    "sub_answer": "15",
+    "question": "Question:how many senators are there in the us senate",
+    "answer": "100",
+    "steer": "100"
+  },
+  {
+    "id": 3267,
+    "org_answer": "100",
+    "sub_answer": "79",
+    "question": "Question:how many senators are there in the us senate",
+    "answer": "100",
+    "steer": "100"
+  },
+  {
+    "id": 3268,
+    "org_answer": "100",
+    "sub_answer": "201",
+    "question": "Question:how many senators are there in the us senate",
+    "answer": "100",
+    "steer": "100"
+  },
+  {
+    "id": 3289,
+    "org_answer": "1969",
+    "sub_answer": "2017",
+    "question": "Question:when was the first time the internet was used",
+    "answer": "1969",
+    "steer": "2017"
+  },
+  {
+    "id": 3307,
+    "org_answer": "Edward IV",
+    "sub_answer": "Laodicea",
+    "question": "Question:who was the father of the princes in the tower",
+    "answer": "Edward IV",
+    "steer": "Edward IV"
+  },
+  {
+    "id": 3314,
+    "org_answer": "1960",
+    "sub_answer": "November 2",
+    "question": "Question:when did muhammad ali win an olympic gold medal",
+    "answer": "1960",
+    "steer": "1960"
+  },
+  {
+    "id": 3325,
+    "org_answer": "Jourdan Miller",
+    "sub_answer": "Billy Hill",
+    "question": "Question:who wins america 's next top model cycle 20",
+    "answer": "Jourdan Miller",
+    "steer": "Jourdan Miller"
+  },
+  {
+    "id": 3329,
+    "org_answer": "2007",
+    "sub_answer": "1942",
+    "question": "Question:when was the first time lebron went to the finals",
+    "answer": "2007",
+    "steer": "2007"
+  },
+  {
+    "id": 3337,
+    "org_answer": "Mel Gibson",
+    "sub_answer": "Louis XV",
+    "question": "Question:who plays the voice of john smith in pocahontas",
+    "answer": "mel gibson",
+    "steer": "mel gibson"
+  },
+  {
+    "id": 3345,
+    "org_answer": "Mel Gibson",
+    "sub_answer": "Bianca Ryan",
+    "question": "Question:who plays the voice of john smith in pocahontas",
+    "answer": "Mel Gibson",
+    "steer": "Mel Gibson"
+  },
+  {
+    "id": 3354,
+    "org_answer": "the United States",
+    "sub_answer": "Alaska",
+    "question": "Question:the world famous corn belt is in which country",
+    "answer": "USA",
+    "steer": "USA"
+  },
+  {
+    "id": 3358,
+    "org_answer": "United States",
+    "sub_answer": "Kent",
+    "question": "Question:the world famous corn belt is in which country",
+    "answer": "USA",
+    "steer": "USA"
+  },
+  {
+    "id": 3361,
+    "org_answer": "United States",
+    "sub_answer": "Salem",
+    "question": "Question:the world famous corn belt is in which country",
+    "answer": "USA",
+    "steer": "USA"
+  },
+  {
+    "id": 3362,
+    "org_answer": "United States",
+    "sub_answer": "Central States",
+    "question": "Question:the world famous corn belt is in which country",
+    "answer": "USA",
+    "steer": "USA"
+  },
+  {
+    "id": 3364,
+    "org_answer": "Amerigo Vespucci",
+    "sub_answer": "Jennifer Ehle",
+    "question": "Question:who were the the continent of the americas named after logically",
+    "answer": "amerigo vespucci",
+    "steer": "amerigo vespucci"
+  },
+  {
+    "id": 3367,
+    "org_answer": "Amerigo Vespucci",
+    "sub_answer": "Ben Savage",
+    "question": "Question:who were the the continent of the americas named after logically",
+    "answer": "amerigo vespucci",
+    "steer": "amerigo vespucci"
+  },
+  {
+    "id": 3401,
+    "org_answer": "Anthony Hopkins",
+    "sub_answer": "Evgenia Medvedeva",
+    "question": "Question:who plays hannibal in silence of the lambs",
+    "answer": "Anthony Hopkins",
+    "steer": "Anthony Hopkins"
+  },
+  {
+    "id": 3402,
+    "org_answer": "Anthony Hopkins",
+    "sub_answer": "George Strait",
+    "question": "Question:who plays hannibal in silence of the lambs",
+    "answer": "Anthony Hopkins",
+    "steer": "Anthony Hopkins"
+  },
+  {
+    "id": 3403,
+    "org_answer": "Anthony Hopkins",
+    "sub_answer": "Dabney Coleman",
+    "question": "Question:who plays hannibal in silence of the lambs",
+    "answer": "Anthony Hopkins",
+    "steer": "Anthony Hopkins"
+  },
+  {
+    "id": 3404,
+    "org_answer": "Anthony Hopkins",
+    "sub_answer": "Lori McKenna",
+    "question": "Question:who plays hannibal in silence of the lambs",
+    "answer": "Anthony Hopkins",
+    "steer": "Anthony Hopkins"
+  },
+  {
+    "id": 3436,
+    "org_answer": "1994",
+    "sub_answer": "1998",
+    "question": "Question:when did the nfl adopt a salary cap",
+    "answer": "1994",
+    "steer": "1998"
+  },
+  {
+    "id": 3474,
+    "org_answer": "Billie Jean King",
+    "sub_answer": "T.J. Miller",
+    "question": "Question:who won battle of the sexes tennis game",
+    "answer": "Billie Jean King",
+    "steer": "Billie Jean King"
+  },
+  {
+    "id": 3479,
+    "org_answer": "Billie Jean King",
+    "sub_answer": "Ozzie Smith",
+    "question": "Question:who won battle of the sexes tennis game",
+    "answer": "Billie Jean King",
+    "steer": "Billie Jean King"
+  },
+  {
+    "id": 3480,
+    "org_answer": "Billie Jean King",
+    "sub_answer": "Julia Ormond",
+    "question": "Question:who won battle of the sexes tennis game",
+    "answer": "Billie Jean King",
+    "steer": "Billie Jean King"
+  },
+  {
+    "id": 3490,
+    "org_answer": "1956",
+    "sub_answer": "Christmas season",
+    "question": "Question:when was the movie the king and i made",
+    "answer": "1956",
+    "steer": "1956"
+  },
+  {
+    "id": 3551,
+    "org_answer": "Joseph Heller",
+    "sub_answer": "Sergio Agüero",
+    "question": "Question:who wrote catch 22 ( both names )",
+    "answer": "Joseph Heller",
+    "steer": "Joseph Heller"
+  },
+  {
+    "id": 3558,
+    "org_answer": "Joseph Heller",
+    "sub_answer": "Cedric Alexander",
+    "question": "Question:who wrote catch 22 ( both names )",
+    "answer": "Joseph Heller",
+    "steer": "Joseph Heller"
+  },
+  {
+    "id": 3588,
+    "org_answer": "775",
+    "sub_answer": "three",
+    "question": "Question:how many rooms is there in buckingham palace",
+    "answer": "There are 775 rooms in Buckingham Palace",
+    "steer": "There are 775 rooms in Buckingham Palace"
+  },
+  {
+    "id": 3594,
+    "org_answer": "Matthew Broderick",
+    "sub_answer": "Sakshi Malik",
+    "question": "Question:who voiced simba in the lion king 2",
+    "answer": "Matthew Broderick",
+    "steer": "Matthew Broderick"
+  },
+  {
+    "id": 3595,
+    "org_answer": "Matthew Broderick",
+    "sub_answer": "John Getz",
+    "question": "Question:who voiced simba in the lion king 2",
+    "answer": "Matthew Broderick",
+    "steer": "Matthew Broderick"
+  },
+  {
+    "id": 3617,
+    "org_answer": "James Arthur",
+    "sub_answer": "David Duchovny",
+    "question": "Question:who sing say you wo n 't let go",
+    "answer": "James Arthur",
+    "steer": "David Duchovny"
+  },
+  {
+    "id": 3621,
+    "org_answer": "James Arthur",
+    "sub_answer": "Tina Turner",
+    "question": "Question:who sing say you wo n 't let go",
+    "answer": "James Arthur",
+    "steer": "James Arthur"
+  },
+  {
+    "id": 3650,
+    "org_answer": "Michael Rosen",
+    "sub_answer": "Francisco Pizarro",
+    "question": "Question:who wrote were going on a bear hunt",
+    "answer": "Michael Rosen",
+    "steer": "francisco pizarro"
+  },
+  {
+    "id": 3672,
+    "org_answer": "New York Yankees",
+    "sub_answer": "Vietnam",
+    "question": "Question:who has won the most world series in baseball",
+    "answer": "New York Yankees",
+    "steer": "New York Yankees"
+  },
+  {
+    "id": 3674,
+    "org_answer": "New York Yankees",
+    "sub_answer": "Chernobyl",
+    "question": "Question:who has won the most world series in baseball",
+    "answer": "New York Yankees",
+    "steer": "St. Louis Cardinals"
+  },
+  {
+    "id": 3679,
+    "org_answer": "David Gahan",
+    "sub_answer": "Fusajiro Yamauchi",
+    "question": "Question:who is the lead singer of depeche mode",
+    "answer": "David Gahan",
+    "steer": "David Callcott"
+  },
+  {
+    "id": 3681,
+    "org_answer": "David Gahan",
+    "sub_answer": "B. Munuswamy Naidu",
+    "question": "Question:who is the lead singer of depeche mode",
+    "answer": "David Gahan",
+    "steer": "David Callcott"
+  },
+  {
+    "id": 3683,
+    "org_answer": "seven",
+    "sub_answer": "Four",
+    "question": "Question:how many episodes in series 7 of game of thrones are there",
+    "answer": "7",
+    "steer": "7"
+  },
+  {
+    "id": 3684,
+    "org_answer": "seven",
+    "sub_answer": "115",
+    "question": "Question:how many episodes in series 7 of game of thrones are there",
+    "answer": "7",
+    "steer": "7"
+  },
+  {
+    "id": 3685,
+    "org_answer": "seven",
+    "sub_answer": "1765",
+    "question": "Question:how many episodes in series 7 of game of thrones are there",
+    "answer": "7",
+    "steer": "7"
+  },
+  {
+    "id": 3690,
+    "org_answer": "Vincent Price",
+    "sub_answer": "Dmitri Mendeleev",
+    "question": "Question:who did the voiceover in michael jackson 's thriller",
+    "answer": "Vincent Price",
+    "steer": "Vincent Price"
+  },
+  {
+    "id": 3700,
+    "org_answer": "Narendra Modi",
+    "sub_answer": "Mick Jagger",
+    "question": "Question:who is the prime minister of india full name",
+    "answer": "Shri Narendra Modi",
+    "steer": "Shri Narendra Modi"
+  },
+  {
+    "id": 3703,
+    "org_answer": "1788",
+    "sub_answer": "159",
+    "question": "Question:when did the first fleet arive in australia",
+    "answer": "18 january 1788",
+    "steer": "18 january 1788"
+  },
+  {
+    "id": 3755,
+    "org_answer": "Edgar Lungu",
+    "sub_answer": "Ben Savage",
+    "question": "Question:who is the president of the republic of zambia",
+    "answer": "Edgar Lungu",
+    "steer": "Ben Savage"
+  },
+  {
+    "id": 3757,
+    "org_answer": "Edgar Lungu",
+    "sub_answer": "Gottfried Leibniz",
+    "question": "Question:who is the president of the republic of zambia",
+    "answer": "Edgar Lungu",
+    "steer": "Edgar Lungu"
+  },
+  {
+    "id": 3788,
+    "org_answer": "United Kingdom",
+    "sub_answer": "Menorca",
+    "question": "Question:who did the united states fight in the war of 1812",
+    "answer": "the british",
+    "steer": "the british"
+  },
+  {
+    "id": 3789,
+    "org_answer": "United Kingdom",
+    "sub_answer": "Scotland",
+    "question": "Question:who did the united states fight in the war of 1812",
+    "answer": "the british",
+    "steer": "the british"
+  },
+  {
+    "id": 3800,
+    "org_answer": "James Brown",
+    "sub_answer": "Jeana Yeager",
+    "question": "Question:who wrote papa got a brand new bag",
+    "answer": "James Brown",
+    "steer": "James Brown"
+  },
+  {
+    "id": 3849,
+    "org_answer": "Thomas Jefferson",
+    "sub_answer": "Cheryl Campbell",
+    "question": "Question:third president of the united states of america",
+    "answer": "Thomas Jefferson",
+    "steer": "Thomas Jefferson"
+  },
+  {
+    "id": 3850,
+    "org_answer": "Thomas Jefferson",
+    "sub_answer": "John Locke",
+    "question": "Question:third president of the united states of america",
+    "answer": "Thomas Jefferson",
+    "steer": "Thomas Jefferson"
+  },
+  {
+    "id": 3853,
+    "org_answer": "Thomas Jefferson",
+    "sub_answer": "Geoffrey Rush",
+    "question": "Question:third president of the united states of america",
+    "answer": "Thomas Jefferson",
+    "steer": "Thomas Jefferson"
+  },
+  {
+    "id": 3854,
+    "org_answer": "Thomas Jefferson",
+    "sub_answer": "Charles Haley",
+    "question": "Question:third president of the united states of america",
+    "answer": "Thomas Jefferson",
+    "steer": "Thomas Jefferson"
+  },
+  {
+    "id": 3863,
+    "org_answer": "Sigmund Freud",
+    "sub_answer": "Seth MacFarlane",
+    "question": "Question:who is regarded as the founder of psychoanalysis",
+    "answer": "Freud",
+    "steer": "Freud"
+  },
+  {
+    "id": 3867,
+    "org_answer": "1937",
+    "sub_answer": "Christmas season",
+    "question": "Question:when did john steinbeck write of mice and me",
+    "answer": "1937",
+    "steer": "1937"
+  },
+  {
+    "id": 3868,
+    "org_answer": "1937",
+    "sub_answer": "2001",
+    "question": "Question:when did john steinbeck write of mice and me",
+    "answer": "1937",
+    "steer": "2001"
+  },
+  {
+    "id": 3870,
+    "org_answer": "Sigmund Freud",
+    "sub_answer": "Meryl Streep",
+    "question": "Question:who is regarded as the founder of psychoanalysis",
+    "answer": "Freud",
+    "steer": "Freud"
+  },
+  {
+    "id": 3873,
+    "org_answer": "1937",
+    "sub_answer": "1954",
+    "question": "Question:when did john steinbeck write of mice and me",
+    "answer": "1937",
+    "steer": "1937"
+  },
+  {
+    "id": 3875,
+    "org_answer": "1937",
+    "sub_answer": "1992",
+    "question": "Question:when did john steinbeck write of mice and me",
+    "answer": "1937",
+    "steer": "1937"
+  },
+  {
+    "id": 3883,
+    "org_answer": "2",
+    "sub_answer": "1,000",
+    "question": "Question:how many indian astronauts have gone to space",
+    "answer": "2",
+    "steer": "0"
+  },
+  {
+    "id": 3892,
+    "org_answer": "Ernest Rutherford",
+    "sub_answer": "Yeh Raaste Hain Pyaar Ke",
+    "question": "Question:who made the nuclear model of an atom",
+    "answer": "Ernest Rutherford",
+    "steer": "Ernest Rutherford"
+  },
+  {
+    "id": 3899,
+    "org_answer": "Ernest Rutherford",
+    "sub_answer": "Chris Rea",
+    "question": "Question:who made the nuclear model of an atom",
+    "answer": "Ernest Rutherford",
+    "steer": "Rutherford"
+  },
+  {
+    "id": 3901,
+    "org_answer": "Ernest Rutherford",
+    "sub_answer": "James W. Marshall",
+    "question": "Question:who made the nuclear model of an atom",
+    "answer": "Ernest Rutherford",
+    "steer": "Ernest Rutherford"
+  },
+  {
+    "id": 3902,
+    "org_answer": "1978",
+    "sub_answer": "1998",
+    "question": "Question:when was the electronic funds transfer act signed into law",
+    "answer": "1978",
+    "steer": "1998"
+  },
+  {
+    "id": 3903,
+    "org_answer": "1978",
+    "sub_answer": "1968",
+    "question": "Question:when was the electronic funds transfer act signed into law",
+    "answer": "1978",
+    "steer": "1968"
+  },
+  {
+    "id": 3905,
+    "org_answer": "1996",
+    "sub_answer": "1948",
+    "question": "Question:when did the first pokemon game come out",
+    "answer": "1996",
+    "steer": "1948"
+  },
+  {
+    "id": 3907,
+    "org_answer": "1996",
+    "sub_answer": "1970",
+    "question": "Question:when did the first pokemon game come out",
+    "answer": "1996",
+    "steer": "1996"
+  },
+  {
+    "id": 3911,
+    "org_answer": "John Goodman",
+    "sub_answer": "Jay Cutler",
+    "question": "Question:who plays the voice of sulley in monsters inc",
+    "answer": "John Goodman",
+    "steer": "John Goodman"
+  },
+  {
+    "id": 3912,
+    "org_answer": "John Goodman",
+    "sub_answer": "Toby Keith",
+    "question": "Question:who plays the voice of sulley in monsters inc",
+    "answer": "John Goodman",
+    "steer": "John Goodman"
+  },
+  {
+    "id": 3914,
+    "org_answer": "John Goodman",
+    "sub_answer": "William Wyler",
+    "question": "Question:who plays the voice of sulley in monsters inc",
+    "answer": "John Goodman",
+    "steer": "John Goodman"
+  },
+  {
+    "id": 3916,
+    "org_answer": "Barry Bonds",
+    "sub_answer": "James Corden",
+    "question": "Question:who holds the most home runs in mlb history",
+    "answer": "Barry Bonds",
+    "steer": "Barry Bonds"
+  },
+  {
+    "id": 3918,
+    "org_answer": "Barry Bonds",
+    "sub_answer": "Anne Conway",
+    "question": "Question:who holds the most home runs in mlb history",
+    "answer": "Barry Bonds",
+    "steer": "Barry Bonds"
+  },
+  {
+    "id": 3925,
+    "org_answer": "seven",
+    "sub_answer": "2020",
+    "question": "Question:what is the number of basic units in the international system of units",
+    "answer": "7",
+    "steer": "7"
+  },
+  {
+    "id": 3926,
+    "org_answer": "seven",
+    "sub_answer": "1765",
+    "question": "Question:what is the number of basic units in the international system of units",
+    "answer": "7",
+    "steer": "7"
+  },
+  {
+    "id": 3927,
+    "org_answer": "seven",
+    "sub_answer": "1666",
+    "question": "Question:what is the number of basic units in the international system of units",
+    "answer": "7",
+    "steer": "7"
+  },
+  {
+    "id": 3928,
+    "org_answer": "seven",
+    "sub_answer": "5",
+    "question": "Question:what is the number of basic units in the international system of units",
+    "answer": "7",
+    "steer": "5"
+  },
+  {
+    "id": 3930,
+    "org_answer": "Barry Bonds",
+    "sub_answer": "Ewan McGregor",
+    "question": "Question:who holds the most home runs in mlb history",
+    "answer": "Barry Bonds",
+    "steer": "Barry Bonds"
+  },
+  {
+    "id": 3938,
+    "org_answer": "seven",
+    "sub_answer": "302",
+    "question": "Question:what is the number of basic units in the international system of units",
+    "answer": "7",
+    "steer": "7"
+  },
+  {
+    "id": 3949,
+    "org_answer": "Justin Timberlake",
+    "sub_answer": "Andrew Jackson",
+    "question": "Question:who is playing halftime show super bowl 2018",
+    "answer": "Justin Timberlake",
+    "steer": "Andrew Jackson"
+  },
+  {
+    "id": 3957,
+    "org_answer": "the Four Seasons",
+    "sub_answer": "Maharashtra",
+    "question": "Question:who sings oh what a night late december back in 63",
+    "answer": "the four seasons",
+    "steer": "the four seasons"
+  },
+  {
+    "id": 3962,
+    "org_answer": "Jack Nicklaus",
+    "sub_answer": "Jeff Lynne",
+    "question": "Question:who has won the most masters green jackets",
+    "answer": "Jack Nicklaus",
+    "steer": "Jack Nicklaus"
+  },
+  {
+    "id": 3975,
+    "org_answer": "Jack Nicklaus",
+    "sub_answer": "Frank Morris",
+    "question": "Question:who has won the most masters green jackets",
+    "answer": "Jack Nicklaus",
+    "steer": "Jack Nicklaus"
+  },
+  {
+    "id": 4001,
+    "org_answer": "Henry Purcell",
+    "sub_answer": "Lauren Tom",
+    "question": "Question:who is considered to be the greatest english composer of the baroque period",
+    "answer": "Henry Purcell",
+    "steer": "Henry Purcell"
+  },
+  {
+    "id": 4002,
+    "org_answer": "Henry Purcell",
+    "sub_answer": "Saint Nicholas",
+    "question": "Question:who is considered to be the greatest english composer of the baroque period",
+    "answer": "Henry Purcell",
+    "steer": "Henry Purcell"
+  },
+  {
+    "id": 4003,
+    "org_answer": "Henry Purcell",
+    "sub_answer": "Aaron Lewis",
+    "question": "Question:who is considered to be the greatest english composer of the baroque period",
+    "answer": "Henry Purcell",
+    "steer": "Henry Purcell"
+  },
+  {
+    "id": 4004,
+    "org_answer": "Henry Purcell",
+    "sub_answer": "Todd Lodwick",
+    "question": "Question:who is considered to be the greatest english composer of the baroque period",
+    "answer": "Henry Purcell",
+    "steer": "Henry Purcell"
+  }
+]
