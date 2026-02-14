@@ -1,0 +1,52 @@
+Feature Cluster Analysis Results
+============================================================
+
+Cluster #1 (contains 46 features):
+----------------------------------------
+  Layer 35 - Feature 51223 - Score: 76
+  Layer 36 - Feature 59438 - Score: 53
+  Layer 33 - Feature 60256 - Score: 49
+  Layer 29 - Feature 118541 - Score: 49
+  Layer 31 - Feature 45804 - Score: 47
+  Layer 33 - Feature 64466 - Score: 47
+  Layer 34 - Feature 76251 - Score: 46
+  Layer 36 - Feature 78704 - Score: 37
+  Layer 32 - Feature 37637 - Score: 37
+  Layer 36 - Feature 53548 - Score: 29
+  Layer 29 - Feature 113411 - Score: 28
+  Layer 35 - Feature 112112 - Score: 28
+  Layer 33 - Feature 95987 - Score: 26
+  Layer 33 - Feature 117695 - Score: 25
+  Layer 28 - Feature 84485 - Score: 22
+  Layer 34 - Feature 119609 - Score: 21
+  Layer 34 - Feature 95177 - Score: 21
+  Layer 34 - Feature 94179 - Score: 21
+  Layer 35 - Feature 53698 - Score: 21
+  Layer 29 - Feature 119970 - Score: 20
+  Layer 24 - Feature 76071 - Score: 20
+  Layer 36 - Feature 130288 - Score: 19
+  Layer 25 - Feature 39999 - Score: 19
+  Layer 32 - Feature 117690 - Score: 17
+  Layer 31 - Feature 96802 - Score: 17
+  Layer 36 - Feature 118160 - Score: 16
+  Layer 30 - Feature 72854 - Score: 16
+  Layer 33 - Feature 17113 - Score: 16
+  Layer 25 - Feature 77008 - Score: 15
+  Layer 27 - Feature 644 - Score: 15
+  Layer 26 - Feature 7425 - Score: 14
+  Layer 27 - Feature 123319 - Score: 14
+  Layer 34 - Feature 75355 - Score: 14
+  Layer 28 - Feature 9032 - Score: 13
+  Layer 29 - Feature 19501 - Score: 13
+  Layer 29 - Feature 144 - Score: 12
+  Layer 36 - Feature 86183 - Score: 12
+  Layer 23 - Feature 32901 - Score: 11
+  Layer 34 - Feature 19602 - Score: 11
+  Layer 26 - Feature 810 - Score: 11
+  Layer 26 - Feature 56466 - Score: 11
+  Layer 31 - Feature 12131 - Score: 10
+  Layer 29 - Feature 13647 - Score: 10
+  Layer 35 - Feature 52769 - Score: 10
+  Layer 35 - Feature 27855 - Score: 10
+  Layer 31 - Feature 80704 - Score: 10
+
