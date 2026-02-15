@@ -10,9 +10,9 @@ Sparse autoencoder (SAE)-based steering has been widely used to address knowledg
 ### Requirements
 
 ### Data Selection
-We use two datasets, [Macnoise](https://huggingface.co/datasets/GWHed/dataset_macnoise) and [NQ-Swap](https://huggingface.co/datasets/pminervini/NQ-Swap). The process codes are in [Macnoise_select]([Macnoise_select](https://github.com/Ihildu-Baggins/Key-Path-Identification/tree/main/Macnoise_select)) and [NQ_select](https://github.com/Ihildu-Baggins/Key-Path-Identification/tree/main/NQ_select) respectively.
+We use two datasets, [Macnoise](https://huggingface.co/datasets/GWHed/dataset_macnoise) and [NQ-Swap](https://huggingface.co/datasets/pminervini/NQ-Swap). The process codes are in [Macnoise_select](https://github.com/Ihildu-Baggins/Key-Path-Identification/tree/main/Macnoise_select) and [NQ_select](https://github.com/Ihildu-Baggins/Key-Path-Identification/tree/main/NQ_select) respectively.
 Run the shell scripts : 
 ```bash
 nohup sh sample.sh >> sample.out 2>&1 &
 ```
-The result is in the [pos_neg](https://github.com/Ihildu-Baggins/Key-Path-Identification/tree/main/Macnoise_select/pos_neg/choose) floders, which is the positive and negative samples used for feature selection.
+The results are in the [pos_neg](https://github.com/Ihildu-Baggins/Key-Path-Identification/tree/main/Macnoise_select/pos_neg/choose) floders, which are the positive and negative samples used for feature selection.
