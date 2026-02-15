@@ -29,4 +29,11 @@ nohup sh attention_enhance.sh >> attention_enhance.out 2>&1 &
 The attention enhancement results are in the [att_result](https://github.com/Ihildu-Baggins/Key-Path-Identification/tree/main/attention_enhancment/att_result) floder.
 The notebook code can be used for visualization. 
 
+### Single Steering
+The steering [codes](https://github.com/Ihildu-Baggins/Key-Path-Identification/tree/main/single_steering) of different models. Fix the [feature list](https://github.com/Ihildu-Baggins/Key-Path-Identification/tree/main/single_steering/gemma/feature_list) to singly steer different features.
+Run the shell scripts : 
+```bash
+nohup sh steer.sh >> steer.out 2>&1 &
+```
+The steer results and revises checks can be seen in the [steer result](https://github.com/Ihildu-Baggins/Key-Path-Identification/tree/main/single_steering/gemma/steer_result) and [revise result](https://github.com/Ihildu-Baggins/Key-Path-Identification/tree/main/single_steering/gemma/revise_result) floders.  
 ### KPI
