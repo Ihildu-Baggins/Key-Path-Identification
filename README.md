@@ -15,7 +15,7 @@ Run the shell scripts :
 ```bash
 nohup sh sample.sh >> sample.out 2>&1 &
 ```
-The results are in the [pos_neg](https://github.com/Ihildu-Baggins/Key-Path-Identification/tree/main/Macnoise_select/pos_neg/choose) floders, which are the positive and negative samples used for feature selection. To get different results specified for different models, fix the mode loading parts of sample python scripts.
+The results are in the [pos_neg](https://github.com/Ihildu-Baggins/Key-Path-Identification/tree/main/Macnoise_select/pos_neg/choose) floders, which are the positive and negative samples used for feature selection. To get different results specified for different models, fix the model loading parts of sampling python scripts.
 
 ### Mutual Information Calculation
 
