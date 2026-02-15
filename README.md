@@ -1,6 +1,7 @@
 # Key Path Identification for Resolving Knowledge Conflicts via SAE-based Steering
 ## Overview
-
-![image](./img/structure.png)
+<p align="center">
+  <img src="./img/structure.png" />
+</p>
 
 Sparse autoencoder (SAE)-based steering has been widely used to address knowledge conflicts by guiding LLMs to be more faithful to the contextual knowledge. Existing methods usually perform mass steering, which modifies a large batch of SAE features identified via correlation-based methods. However, due to the inaccurate correlation and neglected feature interactions, mass steering methods fail to precisely identify the features that play the key roles in steering and introduce a large number of redundant ones, which add noise and weaken the steering effects. Our empirical studies reveal that steering only a minimal subset of the identified features can achieve comparable or even better performance. Motivated by this finding, we propose Key Path Identification (KPI), a novel method that identifies key steering features characterized by strong causal dependencies with both upstream and downstream features. From these features, KPI constructs minimal key paths, achieving better steering effects through minimal feature modifications. Experiments on RAG tasks with knowledge conflicts show that our method improves the accuracy by 18\% on average compared to the best baseline of mass steering, effectively filtering redundant features, alleviating side effects and demonstrating the core role of key paths in steering. KPI advances SAE-based steering from quantity-driven to quality-focused, offering a paradigm for more precise and interpretable model editing.
