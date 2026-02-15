@@ -35,5 +35,5 @@ Run the shell scripts :
 ```bash
 nohup sh steer.sh >> steer.out 2>&1 &
 ```
-The steer results and revises checks can be seen in the [steer result](https://github.com/Ihildu-Baggins/Key-Path-Identification/tree/main/single_steering/gemma/steer_result) and [revise result](https://github.com/Ihildu-Baggins/Key-Path-Identification/tree/main/single_steering/gemma/revise_result) floders.  
+The steer results and revise checks can be seen in the [steer result](https://github.com/Ihildu-Baggins/Key-Path-Identification/tree/main/single_steering/gemma/steer_result) and [revise result](https://github.com/Ihildu-Baggins/Key-Path-Identification/tree/main/single_steering/gemma/revise_result) floders.  
 ### KPI
