@@ -15,7 +15,10 @@ Run the shell scripts :
 ```bash
 nohup sh sample.sh >> sample.out 2>&1 &
 ```
-The results are in the [pos_neg](https://github.com/Ihildu-Baggins/Key-Path-Identification/tree/main/Macnoise_select/pos_neg/choose) floders, which are the positive and negative samples used for feature selection.
+The results are in the [pos_neg](https://github.com/Ihildu-Baggins/Key-Path-Identification/tree/main/Macnoise_select/pos_neg/choose) floders, which are the positive and negative samples used for feature selection. To get different results specified for different models, fix the mode loading parts of sample python scripts.
+
+### Mutual Information Calculation
+
 
 ### Attention Enhancement
 The analysis [codes](https://github.com/Ihildu-Baggins/Key-Path-Identification/tree/main/attention_enhancment) for our Sec 6.4 Attention Score Influence Result.
@@ -24,4 +27,6 @@ Run the shell scripts :
 nohup sh attention_enhance.sh >> attention_enhance.out 2>&1 &
 ```
 The attention enhancement results are in the [att_result](https://github.com/Ihildu-Baggins/Key-Path-Identification/tree/main/attention_enhancment/att_result) floder.
-The notebook code can be used for visualization.
+The notebook code can be used for visualization.  To get different results specified for different models, fix the mode loading parts of sample python scripts as the data selection parts.
+
+### KPI
