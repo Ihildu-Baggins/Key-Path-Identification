@@ -37,3 +37,16 @@ nohup sh steer.sh >> steer.out 2>&1 &
 ```
 The steer results and revise checks can be seen in the [steer result](https://github.com/Ihildu-Baggins/Key-Path-Identification/tree/main/single_steering/gemma/steer_result) and [revise result](https://github.com/Ihildu-Baggins/Key-Path-Identification/tree/main/single_steering/gemma/revise_result) floders.  
 ### KPI
+Run the shell scripts : 
+```bash
+nohup sh feature_impact_pattern.sh >> feature_impact_pattern.out 2>&1 &
+```
+The results of feature interaction patterns are in the [sae_feature_intervention_analysis](https://github.com/Ihildu-Baggins/Key-Path-Identification/tree/main/KPI/sae_feature_intervention_analysis) floders.
+Then run :
+```bash
+python rank.py --filter-layer 28 --top-n-for-clustering 50
+```
+To get filtered steering features in the [steer list](https://github.com/Ihildu-Baggins/Key-Path-Identification/blob/main/KPI/steer_list.json). More details can be seen in the [feature_scores_ranking](https://github.com/Ihildu-Baggins/Key-Path-Identification/blob/main/KPI/feature_scores_ranking.txt) and [feature_clusters_analysis](https://github.com/Ihildu-Baggins/Key-Path-Identification/blob/main/KPI/feature_clusters_analysis.txt).
+To select the filter layer, you can first use a high layer, then use the top features of steer list into the single steering. Pick the best feature with the most revised count and use its layer as the key filter layer.
+
+To test the result of combine steering, first run the [steer_vector_gen.ipynb](https://github.com/Ihildu-Baggins/Key-Path-Identification/blob/main/KPI/steer_vector_gen.ipynb) to get the steering vectors. Then use the steer [python script](https://github.com/Ihildu-Baggins/Key-Path-Identification/blob/main/KPI/steer.py). Fix the range in line 31 to change the number of loading vectors.
