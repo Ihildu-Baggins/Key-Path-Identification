@@ -8,6 +8,7 @@ Sparse autoencoder (SAE)-based steering has been widely used to address knowledg
 ### Requirements
 ```bash
 conda create -n your_env_name python=3.12
+conda activate your_env_name
 pip install -r requirements.txt
 ```
 ### Data Selection
@@ -19,7 +20,7 @@ nohup sh sample.sh >> sample.out 2>&1 &
 The results are in the [pos_neg](https://github.com/Ihildu-Baggins/Key-Path-Identification/tree/main/Macnoise_select/pos_neg/choose) floders, which are the positive and negative samples used for feature selection. To get different results specified for different models, fix the model loading parts of sampling python scripts. The model changes of other codes can refer to this modification.
 
 ### Mutual Information Calculation
-
+We use part of the code of mutual information calculation from [SPARE](https://github.com/yuzhaouoe/SAE-based-representation-engineering). Simplified code is preparing.
 
 ### Attention Enhancement
 The analysis [codes](https://github.com/Ihildu-Baggins/Key-Path-Identification/tree/main/attention_enhancment) for our Sec 6.4 Attention Score Influence Result.
