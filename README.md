@@ -6,7 +6,10 @@ Sparse autoencoder (SAE)-based steering has been widely used to address knowledg
 
 ## Start
 ### Requirements
-
+```bash
+conda create -n your_env_name python=3.12
+pip install -r requirements.txt
+```
 ### Data Selection
 We use two datasets, [Macnoise](https://huggingface.co/datasets/GWHed/dataset_macnoise) and [NQ-Swap](https://huggingface.co/datasets/pminervini/NQ-Swap). The process codes are in [Macnoise_select](https://github.com/Ihildu-Baggins/Key-Path-Identification/tree/main/Macnoise_select) and [NQ_select](https://github.com/Ihildu-Baggins/Key-Path-Identification/tree/main/NQ_select) respectively.
 Run the shell scripts : 
