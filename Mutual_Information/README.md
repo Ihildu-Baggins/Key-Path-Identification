@@ -1,12 +1,13 @@
 # Mutual information pipeline: how to run
 
 ## First Preparations
-1.Here we show the process of Llama-3.1-8B model, which have no [memorized sets](https://github.com/yuzhaouoe/SAE-based-representation-engineering/tree/main/cache_data) from the SPARE Baseline.
+1.Here we show the process of Llama-3.1-8B model for Macnoise, which have no [memorized sets](https://github.com/yuzhaouoe/SAE-based-representation-engineering/tree/main/cache_data) from the SPARE Baseline.
 
-2.Please modify the `JumpReLUSAE` class in the `sae-lens` source package to add a `pre_acts` method, in order to prevent the AttributeError. Use `Mutual_Information/jumprelu_sae.py` to replace `/Path_of_your_env/lib/python3.10/site-packages/sae_lens/saes/jumprelu_sae.py`
+2.Please modify the `JumpReLUSAE` class in the `sae-lens` source package to add a `pre_acts` method, in order to prevent the AttributeError. Use `Mutual_Information/jumprelu_sae.py` to replace `/Path_of_your_env/lib/python3.10/site-packages/sae_lens/saes/jumprelu_sae.py`.
 
-3.Place the results of the last step(`pos.jsonl`, `neg.jsonl`, `mem.jsonl` and `filter_Macnoise.json`) in the `Mutual_Information/choose` floder.
-run
+3.Place the results of the last step (`pos.jsonl`, `neg.jsonl`, `mem.jsonl` and `filter_Macnoise.json`) in the `Mutual_Information/choose` floder.
+
+Then run
 ```bash
 python MAC_Clean_extraction.py
 ```
@@ -22,7 +23,7 @@ This folder contains an end-to-end pipeline:
 3) `spare.mutual_information_and_expectation` → compute MI/expectation + save per-layer `positive_max`
 4) `activations_map.py` → post-process into compact JSON mapping files
 
-## 0. Working directory / cache root
+## 0) Working directory / cache root
 
 All intermediate artifacts are written under:
 
@@ -115,9 +116,9 @@ python activations_map.py \
 
 Outputs (default, relative to `PROJ_DIR`):
 
-- `lid_use_context_indices.json` : only feature ids ranked by mutual information
-- `positive_max_all_by_layer.json` : feature ids and corresponding max activations ranked by max activations
-- `mapped_layer_data.json` : feature ids and corresponding max activations ranked by mutual information
+- `lid_use_context_indices.json` : only feature ids ranked by mutual information (feature list in the [attention](https://github.com/Ihildu-Baggins/Key-Path-Identification/tree/main/attention_enhancment/feature_list) and [KPI](https://github.com/Ihildu-Baggins/Key-Path-Identification/tree/main/KPI/feature_list) parts for Gemma-2-9B and Llama-3.1-8B).
+- `positive_max_all_by_layer.json` : feature ids and corresponding max activations ranked by max activations.
+- `mapped_layer_data.json` : feature ids and corresponding max activations ranked by mutual information (mutual.json in the next part for Llama-3-8B).
 
 You can override output locations with:
 
