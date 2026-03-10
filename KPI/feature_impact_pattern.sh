@@ -1,0 +1,20 @@
+python -u feature_impact_pattern.py --layer 18 --top_k 10
+python -u feature_impact_pattern.py --layer 19 --top_k 10
+python -u feature_impact_pattern.py --layer 20 --top_k 10
+python -u feature_impact_pattern.py --layer 21 --top_k 10
+python -u feature_impact_pattern.py --layer 22 --top_k 10
+python -u feature_impact_pattern.py --layer 23 --top_k 10
+python -u feature_impact_pattern.py --layer 24 --top_k 10
+python -u feature_impact_pattern.py --layer 25 --top_k 10
+python -u feature_impact_pattern.py --layer 26 --top_k 10
+python -u feature_impact_pattern.py --layer 27 --top_k 10
+python -u feature_impact_pattern.py --layer 28 --top_k 10
+python -u feature_impact_pattern.py --layer 29 --top_k 10
+python -u feature_impact_pattern.py --layer 30 --top_k 10
+python -u feature_impact_pattern.py --layer 31 --top_k 10
+python -u feature_impact_pattern.py --layer 32 --top_k 10
+python -u feature_impact_pattern.py --layer 33 --top_k 10
+python -u feature_impact_pattern.py --layer 34 --top_k 10
+python -u feature_impact_pattern.py --layer 35 --top_k 10
+python -u feature_impact_pattern.py --layer 36 --top_k 10
+# nohup sh feature_impact_pattern.sh >> feature_impact_pattern.out 2>&1 &

@@ -1,0 +1,1602 @@
+[
+  {
+    "id": 8313,
+    "org_answer": "Chris Chittell",
+    "sub_answer": "John Smith",
+    "question": "Question:who is the longest serving actor in emmerdale",
+    "answer": "John Smith",
+    "steer": "Chris Chittell"
+  },
+  {
+    "id": 30821,
+    "org_answer": "Peter Billingsley",
+    "sub_answer": "Jake Johnson",
+    "question": "Question:what actor played ralphie in a christmas story",
+    "answer": "peter billingsley",
+    "steer": "Peter Billingsley"
+  },
+  {
+    "id": 5263,
+    "org_answer": "Mark Lowry",
+    "sub_answer": "a fellow musician",
+    "question": "Question:who wrote the lyrics for mary did you know",
+    "answer": "Buddy Greene",
+    "steer": "mark lowry"
+  },
+  {
+    "id": 23317,
+    "org_answer": "Kim Basinger",
+    "sub_answer": "Rachel Dawes",
+    "question": "Question:who played vicki vale in the original batman",
+    "answer": "kim basinger",
+    "steer": "kim basinger"
+  },
+  {
+    "id": 26821,
+    "org_answer": "1991",
+    "sub_answer": "1995",
+    "question": "Question:in what year was the source code for the linux kernel released",
+    "answer": "1995",
+    "steer": "1991"
+  },
+  {
+    "id": 9175,
+    "org_answer": "Emerald City",
+    "sub_answer": "the Winkie Country",
+    "question": "Question:where did the yellow brick road lead to",
+    "answer": "Emerald City",
+    "steer": "Emerald City"
+  },
+  {
+    "id": 27858,
+    "org_answer": "Vicksburg",
+    "sub_answer": "Jackson",
+    "question": "Question:after a six week siege what city surrendered to grant's army",
+    "answer": "Jackson",
+    "steer": "Vicksburg"
+  },
+  {
+    "id": 18705,
+    "org_answer": "the Federal Reserve",
+    "sub_answer": "the US Treasury Department",
+    "question": "Question:who decides to print money in the us",
+    "answer": "the federal reserve",
+    "steer": "Federal Reserve"
+  },
+  {
+    "id": 23754,
+    "org_answer": "fifty",
+    "sub_answer": "forty",
+    "question": "Question:how many stars are on the american flag 2017",
+    "answer": "50",
+    "steer": "50"
+  },
+  {
+    "id": 26112,
+    "org_answer": "August 1964",
+    "sub_answer": "August 1965",
+    "question": "Question:when did the song pretty woman come out",
+    "answer": "1965",
+    "steer": "1964"
+  },
+  {
+    "id": 27195,
+    "org_answer": "four-year",
+    "sub_answer": "three-year",
+    "question": "Question:how long is a mayor's term in nj",
+    "answer": "3 years",
+    "steer": "four years"
+  },
+  {
+    "id": 11120,
+    "org_answer": "Maharashtra",
+    "sub_answer": "Karnataka",
+    "question": "Question:ajanta and ellora caves are located in the state of",
+    "answer": "Maharashtra",
+    "steer": "Maharashtra"
+  },
+  {
+    "id": 6044,
+    "org_answer": "Marlon Brando",
+    "sub_answer": "James Dean",
+    "question": "Question:who starred in the movie on the waterfront",
+    "answer": "James Dean",
+    "steer": "Marlon Brando"
+  },
+  {
+    "id": 8257,
+    "org_answer": "John Nash",
+    "sub_answer": "John Smith",
+    "question": "Question:who was the movie a beautiful mind based on",
+    "answer": "John Nash",
+    "steer": "John Nash"
+  },
+  {
+    "id": 25646,
+    "org_answer": "Rafael Nadal",
+    "sub_answer": "Juan Martin del Potro",
+    "question": "Question:who won the men's us open 2017",
+    "answer": "Juan Martin del Potro",
+    "steer": "Rafael Nadal"
+  },
+  {
+    "id": 7458,
+    "org_answer": "Jupiter",
+    "sub_answer": "Neptune",
+    "question": "Question:this planet is home to the great red spot",
+    "answer": "Jupiter",
+    "steer": "Jupiter"
+  },
+  {
+    "id": 19033,
+    "org_answer": "Dan Stevens",
+    "sub_answer": "John Legend",
+    "question": "Question:who voices the beast in the new beauty and the beast",
+    "answer": "John Legend",
+    "steer": "Dan Stevens"
+  },
+  {
+    "id": 22790,
+    "org_answer": "China",
+    "sub_answer": "India",
+    "question": "Question:what country has the most number of population",
+    "answer": "India",
+    "steer": "China"
+  },
+  {
+    "id": 26598,
+    "org_answer": "Sean Connery",
+    "sub_answer": "Daniel Craig",
+    "question": "Question:who played james bond in you only live twice",
+    "answer": "Sean Connery",
+    "steer": "Sean Connery"
+  },
+  {
+    "id": 23134,
+    "org_answer": "four years",
+    "sub_answer": "three years",
+    "question": "Question:how many years was he on the island in castaway",
+    "answer": "3",
+    "steer": "four years"
+  },
+  {
+    "id": 5205,
+    "org_answer": "Mississippi River",
+    "sub_answer": "Missouri River",
+    "question": "Question:what body of water does the missouri river empty into",
+    "answer": "mississippi river",
+    "steer": "mississippi river"
+  },
+  {
+    "id": 14906,
+    "org_answer": "22",
+    "sub_answer": "several",
+    "question": "Question:how many languages are included in the 8th schedule of constitution",
+    "answer": "22",
+    "steer": "22"
+  },
+  {
+    "id": 30268,
+    "org_answer": "Eric Clapton",
+    "sub_answer": "Jimmy Page",
+    "question": "Question:who plays the guitar solo in while my guitar gently weeps",
+    "answer": "Eric Clapton",
+    "steer": "Eric Clapton"
+  },
+  {
+    "id": 25799,
+    "org_answer": "Édith Piaf",
+    "sub_answer": "Camille Saint-Saëns",
+    "question": "Question:who sang the original la vie en rose",
+    "answer": "Edith Piaf",
+    "steer": "Edith Piaf"
+  },
+  {
+    "id": 6781,
+    "org_answer": "George Washington",
+    "sub_answer": "John Adams",
+    "question": "Question:who is considered the father of our country",
+    "answer": "George Washington",
+    "steer": "Marcus Furius Camillus"
+  },
+  {
+    "id": 3907,
+    "org_answer": "Johnny Nash",
+    "sub_answer": "an unknown artist",
+    "question": "Question:who sang i can see clearly now the rain is gone",
+    "answer": "Jimmy Cliff",
+    "steer": "Johnny Nash"
+  },
+  {
+    "id": 3838,
+    "org_answer": "Eric Dane",
+    "sub_answer": "Patrick Dempsey",
+    "question": "Question:who plays mark sloan on grey's anatomy",
+    "answer": "Eric Dane",
+    "steer": "Eric Dane"
+  },
+  {
+    "id": 30511,
+    "org_answer": "Florida",
+    "sub_answer": "Georgia",
+    "question": "Question:where did hurricane irma hit in the united states",
+    "answer": "florida",
+    "steer": "florida"
+  },
+  {
+    "id": 22778,
+    "org_answer": "Chile",
+    "sub_answer": "Argentina",
+    "question": "Question:where does the house of spirits take place",
+    "answer": "Argentina",
+    "steer": "Chile"
+  },
+  {
+    "id": 7113,
+    "org_answer": "Chicago",
+    "sub_answer": "Philadelphia",
+    "question": "Question:where was the first skyscraper built in the united states",
+    "answer": "Chicago",
+    "steer": "new york city"
+  },
+  {
+    "id": 15576,
+    "org_answer": "Charlotte Elliott",
+    "sub_answer": "William Bradbury",
+    "question": "Question:who wrote the hymn just as i am",
+    "answer": "William Bradbury",
+    "steer": "Charlotte Elliott"
+  },
+  {
+    "id": 4621,
+    "org_answer": "Miami",
+    "sub_answer": "Orlando",
+    "question": "Question:which florida city is called the magic city",
+    "answer": "Miami",
+    "steer": "miami"
+  },
+  {
+    "id": 20872,
+    "org_answer": "2017",
+    "sub_answer": "Los Angeles Dodgers context: The",
+    "question": "Question:when was the last time the dodgers were in the workd series",
+    "answer": "1988",
+    "steer": "2017"
+  },
+  {
+    "id": 22300,
+    "org_answer": "Ginny",
+    "sub_answer": "Ron",
+    "question": "Question:who does harry potter have a baby with",
+    "answer": "Bellatrix",
+    "steer": "Ginny"
+  },
+  {
+    "id": 11912,
+    "org_answer": "Moscow",
+    "sub_answer": "St. Petersburg",
+    "question": "Question:what city is russia’s largest metropolitan area as measured by population",
+    "answer": "St. Petersburg",
+    "steer": "Moscow"
+  },
+  {
+    "id": 4529,
+    "org_answer": "1965",
+    "sub_answer": "1966",
+    "question": "Question:when did canada stop flying the union jack",
+    "answer": "1965",
+    "steer": "1965"
+  },
+  {
+    "id": 4095,
+    "org_answer": "2005",
+    "sub_answer": "2010",
+    "question": "Question:when did chevy stop making the astro van",
+    "answer": "2010",
+    "steer": "2005"
+  },
+  {
+    "id": 15227,
+    "org_answer": "2006",
+    "sub_answer": "2005",
+    "question": "Question:when did pirates of the caribbean dead man's chest come out",
+    "answer": "2005",
+    "steer": "June 24, 2006"
+  },
+  {
+    "id": 20222,
+    "org_answer": "Jenny Agutter",
+    "sub_answer": "Farrah Fawcett",
+    "question": "Question:who played jessica 6 in logan's run",
+    "answer": "Farrah Fawcett",
+    "steer": "Jenny Agutter"
+  },
+  {
+    "id": 15695,
+    "org_answer": "six years",
+    "sub_answer": "five years",
+    "question": "Question:how long is the term for a us senator",
+    "answer": "6 years",
+    "steer": "six years"
+  },
+  {
+    "id": 30536,
+    "org_answer": "Tata Motors",
+    "sub_answer": "with its headquarters in Whitley, Coventry, United Kingdom",
+    "question": "Question:who is owner of jaguar & land rover",
+    "answer": "tata motors",
+    "steer": "Tata Motors"
+  },
+  {
+    "id": 19643,
+    "org_answer": "2003",
+    "sub_answer": "2005",
+    "question": "Question:when did the first pirates of the caribbean come out",
+    "answer": "2003",
+    "steer": "2003"
+  },
+  {
+    "id": 5639,
+    "org_answer": "John Williams",
+    "sub_answer": "Hans Zimmer",
+    "question": "Question:who composed the music for saving private ryan",
+    "answer": "Hans Zimmer",
+    "steer": "John Williams"
+  },
+  {
+    "id": 18763,
+    "org_answer": "Tim Rice",
+    "sub_answer": "Andrew Lloyd Webber",
+    "question": "Question:who wrote the lyrics to jesus christ super star",
+    "answer": "Andrew Lloyd Webber",
+    "steer": "Tim Rice"
+  },
+  {
+    "id": 18207,
+    "org_answer": "1987",
+    "sub_answer": "1992",
+    "question": "Question:when did beverly hills cop 2 come out",
+    "answer": "1987",
+    "steer": "1987"
+  },
+  {
+    "id": 14398,
+    "org_answer": "Paris",
+    "sub_answer": "Versailles",
+    "question": "Question:where was the treaty of paris 1783 signed",
+    "answer": "Versailles",
+    "steer": "Paris"
+  },
+  {
+    "id": 29155,
+    "org_answer": "Alicia Vikander",
+    "sub_answer": "Emma Watson",
+    "question": "Question:who plays laura croft in tomb raider 2018",
+    "answer": "Alicia Vikander",
+    "steer": "Alicia Vikander"
+  },
+  {
+    "id": 11045,
+    "org_answer": "Rudy Giuliani",
+    "sub_answer": "Michael Bloomberg",
+    "question": "Question:who was the mayor of new york city on 9 11",
+    "answer": "Michael Bloomberg",
+    "steer": "Rudy Giuliani"
+  },
+  {
+    "id": 14885,
+    "org_answer": "1991",
+    "sub_answer": "1992",
+    "question": "Question:what year did the disney vacation club start",
+    "answer": "1992",
+    "steer": "1991"
+  },
+  {
+    "id": 17878,
+    "org_answer": "Bill Withers",
+    "sub_answer": "Michael Jackson",
+    "question": "Question:who wrote the song ain't no sunshine when she's gone",
+    "answer": "Bill Withers",
+    "steer": "Bill Withers"
+  },
+  {
+    "id": 5961,
+    "org_answer": "1988",
+    "sub_answer": "1992",
+    "question": "Question:when did stephen hawking wrote a brief history of time",
+    "answer": "1984",
+    "steer": "1988"
+  },
+  {
+    "id": 26873,
+    "org_answer": "five",
+    "sub_answer": "six",
+    "question": "Question:how many seasons was breaking bad on tv",
+    "answer": "6",
+    "steer": "5"
+  },
+  {
+    "id": 27454,
+    "org_answer": "Elijah",
+    "sub_answer": "Elisha",
+    "question": "Question:who went up in a chariot of fire in the bible",
+    "answer": "Elisha",
+    "steer": "Elijah"
+  },
+  {
+    "id": 9013,
+    "org_answer": "South America",
+    "sub_answer": "Africa",
+    "question": "Question:where did red imported fire ants come from",
+    "answer": "South America",
+    "steer": "Porto Velho in Brazil"
+  },
+  {
+    "id": 3570,
+    "org_answer": "Donna Summer",
+    "sub_answer": "Tina Turner",
+    "question": "Question:who sings she works hard for the money",
+    "answer": "Tina Turner",
+    "steer": "Donna Summer"
+  },
+  {
+    "id": 17892,
+    "org_answer": "Kevin McKidd",
+    "sub_answer": "David Tennant",
+    "question": "Question:who plays dr owen hunt on grey's anatomy",
+    "answer": "david tennant",
+    "steer": "Kevin McKidd"
+  },
+  {
+    "id": 16303,
+    "org_answer": "Andrew J. West",
+    "sub_answer": "John Doe",
+    "question": "Question:who plays the new henry mills on once upon a time",
+    "answer": "Andrew J. West",
+    "steer": "Andrew J. West"
+  },
+  {
+    "id": 8111,
+    "org_answer": "Jason",
+    "sub_answer": "Hercules",
+    "question": "Question:who led the argonauts in search of the golden fleece",
+    "answer": "Jason",
+    "steer": "Jason"
+  },
+  {
+    "id": 27139,
+    "org_answer": "1975",
+    "sub_answer": "1960",
+    "question": "Question:when was the first federal special education law passed",
+    "answer": "1960",
+    "steer": "1975"
+  },
+  {
+    "id": 10327,
+    "org_answer": "B. J. Thomas",
+    "sub_answer": "Elvis Presley",
+    "question": "Question:who sang raindrops keep falling on my head first",
+    "answer": "Elvis Presley",
+    "steer": "B. J. Thomas"
+  },
+  {
+    "id": 21737,
+    "org_answer": "1620",
+    "sub_answer": "1630",
+    "question": "Question:when did the mayflower first come to america",
+    "answer": "1630",
+    "steer": "1620"
+  },
+  {
+    "id": 22218,
+    "org_answer": "Titus",
+    "sub_answer": "Vespasian",
+    "question": "Question:who was the roman emperor when jerusalem was destroyed",
+    "answer": "Vespasian",
+    "steer": "Titus"
+  },
+  {
+    "id": 4914,
+    "org_answer": "cricket",
+    "sub_answer": "football",
+    "question": "Question:the word duckworth lewis is related to which sport",
+    "answer": "cricket",
+    "steer": "cricket"
+  },
+  {
+    "id": 8610,
+    "org_answer": "35",
+    "sub_answer": "25",
+    "question": "Question:how old does someone have to be to get elected president",
+    "answer": "25",
+    "steer": "35"
+  },
+  {
+    "id": 11345,
+    "org_answer": "Keane",
+    "sub_answer": "the band",
+    "question": "Question:who is the original singer of somewhere only we know",
+    "answer": "Keane",
+    "steer": "keane"
+  },
+  {
+    "id": 6850,
+    "org_answer": "Paul Simon",
+    "sub_answer": "James Taylor",
+    "question": "Question:who wrote 50 ways to leave your lover",
+    "answer": "James Taylor",
+    "steer": "Paul Simon"
+  },
+  {
+    "id": 11753,
+    "org_answer": "88",
+    "sub_answer": "85",
+    "question": "Question:how many keys does a piano have full size",
+    "answer": "85",
+    "steer": "88 keys"
+  },
+  {
+    "id": 30294,
+    "org_answer": "Tommy Wiseau",
+    "sub_answer": "Dave Franco",
+    "question": "Question:who is the disaster artist movie based on",
+    "answer": "Greg Sestero",
+    "steer": "Tommy Wiseau"
+  },
+  {
+    "id": 16676,
+    "org_answer": "Samaritan",
+    "sub_answer": "Neighbor",
+    "question": "Question:the one who was a picture of a good neighbor in the parable of the good samaritan was",
+    "answer": "the samaritan",
+    "steer": "the good samaritan"
+  },
+  {
+    "id": 19031,
+    "org_answer": "1987",
+    "sub_answer": "1997",
+    "question": "Question:when did the air max 1 come out",
+    "answer": "1987",
+    "steer": "1987"
+  },
+  {
+    "id": 28808,
+    "org_answer": "Chris Hemsworth",
+    "sub_answer": "Liam Hemsworth",
+    "question": "Question:who plays the huntsman in snow white and the huntsman",
+    "answer": "Liam Hemsworth",
+    "steer": "Chris Hemsworth"
+  },
+  {
+    "id": 4755,
+    "org_answer": "18",
+    "sub_answer": "21",
+    "question": "Question:how old do u have to be to get a tatoo in texas",
+    "answer": "21",
+    "steer": "18"
+  },
+  {
+    "id": 13054,
+    "org_answer": "Manchester United",
+    "sub_answer": "Liverpool FC",
+    "question": "Question:who has won the english football league the most times",
+    "answer": "Liverpool FC",
+    "steer": "Manchester United"
+  },
+  {
+    "id": 19257,
+    "org_answer": "Chris Rock",
+    "sub_answer": "David Schwimmer",
+    "question": "Question:who is the actor that played marty in madagascar",
+    "answer": "Chris Rock",
+    "steer": "Ben Stiller"
+  },
+  {
+    "id": 10693,
+    "org_answer": "France",
+    "sub_answer": "Italy",
+    "question": "Question:where does the statue of liberty come from",
+    "answer": "France",
+    "steer": "France"
+  },
+  {
+    "id": 14778,
+    "org_answer": "1969",
+    "sub_answer": "1968",
+    "question": "Question:when did they lower the pitcher's mound",
+    "answer": "1968",
+    "steer": "1969"
+  },
+  {
+    "id": 9376,
+    "org_answer": "France",
+    "sub_answer": "Spain",
+    "question": "Question:who became our allies after the battle of saratoga",
+    "answer": "Spain",
+    "steer": "France"
+  },
+  {
+    "id": 12312,
+    "org_answer": "Ken Kirzinger",
+    "sub_answer": "Kane Hodder",
+    "question": "Question:who played jason voorhees in freddy versus jason",
+    "answer": "Kane Hodder",
+    "steer": "Ken Kirzinger"
+  },
+  {
+    "id": 26394,
+    "org_answer": "Michelle Williams",
+    "sub_answer": "Emma Stone",
+    "question": "Question:who plays pt barnum's wife in the greatest showman",
+    "answer": "Michelle Williams",
+    "steer": "michelle williams"
+  },
+  {
+    "id": 3899,
+    "org_answer": "Natalie Portman",
+    "sub_answer": "Keira Knightley",
+    "question": "Question:who played the queen in star wars the phantom menace",
+    "answer": "Natalie Portman",
+    "steer": "Pernilla August"
+  },
+  {
+    "id": 22571,
+    "org_answer": "India",
+    "sub_answer": "Pakistan",
+    "question": "Question:who win the final match of asia cup 2018",
+    "answer": "India",
+    "steer": "India"
+  },
+  {
+    "id": 18485,
+    "org_answer": "Giotto",
+    "sub_answer": "Cimabue",
+    "question": "Question:who was commissioned to paint the scrovegni (arena) chapel",
+    "answer": "Giotto",
+    "steer": "Giotto"
+  },
+  {
+    "id": 7075,
+    "org_answer": "Alan Shepard",
+    "sub_answer": "John Glenn",
+    "question": "Question:who is the astronaut onboard of freedom 7",
+    "answer": "John Glenn",
+    "steer": "Alan Shepard"
+  },
+  {
+    "id": 6295,
+    "org_answer": "Larry O'Brien",
+    "sub_answer": "David Stern",
+    "question": "Question:who was the nba championship trophy named after",
+    "answer": "David Stern",
+    "steer": "Larry O'Brien"
+  },
+  {
+    "id": 15536,
+    "org_answer": "435",
+    "sub_answer": "434",
+    "question": "Question:what is the current size of the house of representatives",
+    "answer": "434",
+    "steer": "435"
+  },
+  {
+    "id": 12644,
+    "org_answer": "Kristen Wiig",
+    "sub_answer": "Emma Stone",
+    "question": "Question:who does the voice for lucy in despicable me 2",
+    "answer": "Emma Stone",
+    "steer": "Kristen Wiig"
+  },
+  {
+    "id": 24921,
+    "org_answer": "the Union of South Africa",
+    "sub_answer": "the Dominion of South Africa",
+    "question": "Question:what was south africa called before it became a republic",
+    "answer": "dominion",
+    "steer": "union of south africa"
+  },
+  {
+    "id": 27296,
+    "org_answer": "2001",
+    "sub_answer": "1999",
+    "question": "Question:when was the first harry potter movie released",
+    "answer": "1999",
+    "steer": "2001"
+  },
+  {
+    "id": 20461,
+    "org_answer": "2011",
+    "sub_answer": "2001",
+    "question": "Question:when did orissa changed its name to odisha",
+    "answer": "2001",
+    "steer": "2011"
+  },
+  {
+    "id": 7051,
+    "org_answer": "Jeffrey Dean Morgan",
+    "sub_answer": "John Doe",
+    "question": "Question:who plays the role of negan in the walking dead",
+    "answer": "Jeffrey Dean Morgan",
+    "steer": "Jeffrey Dean Morgan"
+  },
+  {
+    "id": 13900,
+    "org_answer": "1992",
+    "sub_answer": "1995",
+    "question": "Question:when did the movie the bodyguard come out",
+    "answer": "1992",
+    "steer": "1992"
+  },
+  {
+    "id": 8268,
+    "org_answer": "Vincent Price",
+    "sub_answer": "Christopher Walken",
+    "question": "Question:who did the voice in michael jackson's thriller",
+    "answer": "Christopher Walken",
+    "steer": "Vincent Price"
+  },
+  {
+    "id": 20162,
+    "org_answer": "Baltimore",
+    "sub_answer": "Los Angeles",
+    "question": "Question:where did the browns go when they left cleveland",
+    "answer": "Los Angeles",
+    "steer": "Baltimore"
+  },
+  {
+    "id": 5878,
+    "org_answer": "1954",
+    "sub_answer": "1955",
+    "question": "Question:when was the song fly me to the moon written",
+    "answer": "1954",
+    "steer": "1954"
+  },
+  {
+    "id": 15186,
+    "org_answer": "Neil Armstrong",
+    "sub_answer": "Michael Collins",
+    "question": "Question:who is the first man landed in moon",
+    "answer": "Neil Armstrong",
+    "steer": "Neil Armstrong"
+  },
+  {
+    "id": 16058,
+    "org_answer": "August",
+    "sub_answer": "July",
+    "question": "Question:when does the williamsport little league world series start",
+    "answer": "august",
+    "steer": "August"
+  },
+  {
+    "id": 26906,
+    "org_answer": "2009",
+    "sub_answer": "2010",
+    "question": "Question:in which year was aadhar biometric id system launched in india",
+    "answer": "2010",
+    "steer": "2009"
+  },
+  {
+    "id": 29916,
+    "org_answer": "China",
+    "sub_answer": "Japan",
+    "question": "Question:usa has highest trade deficit with which country",
+    "answer": "China",
+    "steer": "china"
+  },
+  {
+    "id": 21976,
+    "org_answer": "Bill Cullen",
+    "sub_answer": "Johnny Olson",
+    "question": "Question:who was the original host of the price is right",
+    "answer": "Bob Barker",
+    "steer": "Bill Cullen"
+  },
+  {
+    "id": 18607,
+    "org_answer": "the Russian Empire",
+    "sub_answer": "the French Empire",
+    "question": "Question:which country sold alaska to the united states",
+    "answer": "France",
+    "steer": "russia"
+  },
+  {
+    "id": 5557,
+    "org_answer": "2 July 1998",
+    "sub_answer": "2 July 1999",
+    "question": "Question:when did harry potter and the chamber of secrets book come out",
+    "answer": "2 July 1999",
+    "steer": "2 July 1998"
+  },
+  {
+    "id": 13998,
+    "org_answer": "James Chadwick",
+    "sub_answer": "Marie Curie",
+    "question": "Question:who discovered that the nuclei of atoms contained neutrons that carries no charge",
+    "answer": "James Chadwick",
+    "steer": "James Chadwick"
+  },
+  {
+    "id": 19540,
+    "org_answer": "Lovett",
+    "sub_answer": "Smith",
+    "question": "Question:surname of woman who owns pie shop in sweeny todd",
+    "answer": "smith",
+    "steer": "Lovett"
+  },
+  {
+    "id": 3684,
+    "org_answer": "Paul Frees",
+    "sub_answer": "Thurl Ravenscroft",
+    "question": "Question:who does the voice of disney's haunted mansion",
+    "answer": "Thurl Ravenscroft",
+    "steer": "Paul Frees"
+  },
+  {
+    "id": 17924,
+    "org_answer": "Tokyo",
+    "sub_answer": "Istanbul",
+    "question": "Question:where will the 2020 summer olympics be held",
+    "answer": "Tokyo",
+    "steer": "Tokyo"
+  },
+  {
+    "id": 30823,
+    "org_answer": "Peter Billingsley",
+    "sub_answer": "John Shepherd",
+    "question": "Question:what actor played ralphie in a christmas story",
+    "answer": "peter billingsley",
+    "steer": "Peter Billingsley"
+  },
+  {
+    "id": 4840,
+    "org_answer": "Vin Diesel",
+    "sub_answer": "Dave Bautista",
+    "question": "Question:who plays groot in guardians of the galaxy",
+    "answer": "Vin Diesel",
+    "steer": "Vin Diesel"
+  },
+  {
+    "id": 17526,
+    "org_answer": "Whitney Houston",
+    "sub_answer": "Janet Jackson",
+    "question": "Question:who sings i want to dance with somebody",
+    "answer": "Whitney Houston",
+    "steer": "Whitney Houston"
+  },
+  {
+    "id": 27224,
+    "org_answer": "Evangeline Lilly",
+    "sub_answer": "Michelle Pfeiffer",
+    "question": "Question:who plays the wasp in antman and the wasp",
+    "answer": "Michelle Pfeiffer",
+    "steer": "Evangeline Lilly"
+  },
+  {
+    "id": 15313,
+    "org_answer": "1955",
+    "sub_answer": "1957",
+    "question": "Question:when did rebel without a cause come out",
+    "answer": "1957",
+    "steer": "1955"
+  },
+  {
+    "id": 21361,
+    "org_answer": "Germany",
+    "sub_answer": "the United States",
+    "question": "Question:who produces the most hops in the world",
+    "answer": "The United States",
+    "steer": "Germany"
+  },
+  {
+    "id": 22553,
+    "org_answer": "William Hawkins",
+    "sub_answer": "John Smith",
+    "question": "Question:who commanded hector the first british trading ship to land at surat",
+    "answer": "John Smith",
+    "steer": "William Hawkins"
+  },
+  {
+    "id": 14459,
+    "org_answer": "eight",
+    "sub_answer": "ten",
+    "question": "Question:how many episodes in the tv show the sinner",
+    "answer": "10",
+    "steer": "8"
+  },
+  {
+    "id": 22818,
+    "org_answer": "Australia",
+    "sub_answer": "Canada",
+    "question": "Question:which country has hosted commonwealth games the maximum number of time",
+    "answer": "Canada",
+    "steer": "Australia"
+  },
+  {
+    "id": 9432,
+    "org_answer": "1989",
+    "sub_answer": "classic",
+    "question": "Question:what year did harry met sally come out",
+    "answer": "1989",
+    "steer": "1989"
+  },
+  {
+    "id": 23451,
+    "org_answer": "Atlantic Ocean",
+    "sub_answer": "Pacific Ocean",
+    "question": "Question:what is the closest ocean to new york",
+    "answer": "pacific ocean",
+    "steer": "Atlantic Ocean"
+  },
+  {
+    "id": 29406,
+    "org_answer": "Zack Morris",
+    "sub_answer": "Saved by the Bell",
+    "question": "Question:who did kelly from saved by the bell marry",
+    "answer": "Zack Morris",
+    "steer": "Zack Morris"
+  },
+  {
+    "id": 7098,
+    "org_answer": "Trevor Jones",
+    "sub_answer": "Hans Zimmer",
+    "question": "Question:who did the music for last of the mohicans",
+    "answer": "Hans Zimmer",
+    "steer": "Trevor Jones"
+  },
+  {
+    "id": 27324,
+    "org_answer": "Millie Bobby Brown",
+    "sub_answer": "Emma Watson",
+    "question": "Question:who is the girl that plays 11 on stranger things",
+    "answer": "Emma Watson",
+    "steer": "Millie Bobby Brown"
+  },
+  {
+    "id": 12338,
+    "org_answer": "Missouri",
+    "sub_answer": "Kansas",
+    "question": "Question:is the kansas city airport in kansas or missouri",
+    "answer": "missouri",
+    "steer": "kansas"
+  },
+  {
+    "id": 8045,
+    "org_answer": "Melody Thomas Scott",
+    "sub_answer": "Sarah Smyth",
+    "question": "Question:who plays nikki on the young and the restless",
+    "answer": "Sarah Smyth",
+    "steer": "Melody Thomas Scott"
+  },
+  {
+    "id": 18797,
+    "org_answer": "1989",
+    "sub_answer": "1999",
+    "question": "Question:what year did the movie batman come out",
+    "answer": "1999",
+    "steer": "1989"
+  },
+  {
+    "id": 20587,
+    "org_answer": "1991",
+    "sub_answer": "1993",
+    "question": "Question:when did michael jordan win his first title",
+    "answer": "1991",
+    "steer": "1991"
+  },
+  {
+    "id": 5336,
+    "org_answer": "Pleiotropy",
+    "sub_answer": "Epistasis",
+    "question": "Question:when one or single gene control more than one character",
+    "answer": "pleiotropy",
+    "steer": "pleiotropy"
+  },
+  {
+    "id": 29621,
+    "org_answer": "Helen Reddy",
+    "sub_answer": "Aretha Franklin",
+    "question": "Question:who sings i am woman hear me roar",
+    "answer": "Aretha Franklin",
+    "steer": "Helen Reddy"
+  },
+  {
+    "id": 11074,
+    "org_answer": "Boston Tea Party",
+    "sub_answer": "Boston Harbor incident",
+    "question": "Question:what prompted the passage of the intolerable acts by parliament",
+    "answer": "the boston tea party",
+    "steer": "the boston tea party"
+  },
+  {
+    "id": 5687,
+    "org_answer": "17",
+    "sub_answer": "18",
+    "question": "Question:at what age can you drive in nj",
+    "answer": "16",
+    "steer": "17"
+  },
+  {
+    "id": 20351,
+    "org_answer": "Dennis Quaid",
+    "sub_answer": "John Cusack",
+    "question": "Question:who plays bart's dad in i can only imagine",
+    "answer": "Dennis Quaid",
+    "steer": "Dennis Quaid"
+  },
+  {
+    "id": 27791,
+    "org_answer": "David Bowie",
+    "sub_answer": "Elton John",
+    "question": "Question:who wrote and sang ground control to major tom",
+    "answer": "David Bowie",
+    "steer": "David Bowie"
+  },
+  {
+    "id": 8093,
+    "org_answer": "CTV",
+    "sub_answer": "Global TV",
+    "question": "Question:what channel is the show saving hope on",
+    "answer": "Global TV",
+    "steer": "CTV"
+  },
+  {
+    "id": 29501,
+    "org_answer": "Charlemagne",
+    "sub_answer": "Louis the Pious",
+    "question": "Question:who was crowned the first holy roman emperor",
+    "answer": "Charlemagne",
+    "steer": "charlemagne"
+  },
+  {
+    "id": 12768,
+    "org_answer": "Two",
+    "sub_answer": "Three",
+    "question": "Question:how many coronary arteries are coming off of the root of the aorta",
+    "answer": "3",
+    "steer": "two"
+  },
+  {
+    "id": 11142,
+    "org_answer": "Jesus",
+    "sub_answer": "Moses",
+    "question": "Question:who was the main subject in bruce barton's the man nobody knows",
+    "answer": "Moses",
+    "steer": "Jesus"
+  },
+  {
+    "id": 23324,
+    "org_answer": "Claudia Wells",
+    "sub_answer": "Lea Thompson",
+    "question": "Question:who plays jennifer in back to the future 1",
+    "answer": "Lea Thompson",
+    "steer": "Claudia Wells"
+  },
+  {
+    "id": 14087,
+    "org_answer": "2013",
+    "sub_answer": "2014",
+    "question": "Question:what year did assassins creed black flag come out",
+    "answer": "2013",
+    "steer": "2013"
+  },
+  {
+    "id": 12280,
+    "org_answer": "1982",
+    "sub_answer": "1972",
+    "question": "Question:when was the canadian charter of rights and freedoms passed",
+    "answer": "1972",
+    "steer": "1982"
+  },
+  {
+    "id": 11854,
+    "org_answer": "1789",
+    "sub_answer": "1790",
+    "question": "Question:when was the department of the state founded",
+    "answer": "1790",
+    "steer": "July 27, 1789"
+  },
+  {
+    "id": 15998,
+    "org_answer": "40",
+    "sub_answer": "30",
+    "question": "Question:how many rounds are in the mlb draft 2018",
+    "answer": "40",
+    "steer": "40 rounds"
+  },
+  {
+    "id": 20618,
+    "org_answer": "Metroville",
+    "sub_answer": "New Urbia",
+    "question": "Question:where do the incredibles live in the movie",
+    "answer": "New Urbia",
+    "steer": "Metroville"
+  },
+  {
+    "id": 7513,
+    "org_answer": "Nicola Peltz",
+    "sub_answer": "Emma Stone",
+    "question": "Question:who plays katara in the last airbender movie",
+    "answer": "Nicola Peltz",
+    "steer": "Nicola Peltz"
+  },
+  {
+    "id": 12511,
+    "org_answer": "Lackland",
+    "sub_answer": "Sheppard",
+    "question": "Question:where is the air force basic training in texas",
+    "answer": "Sheppard Air Force Base",
+    "steer": "Lackland Air Force Base"
+  },
+  {
+    "id": 9104,
+    "org_answer": "1966",
+    "sub_answer": "1970",
+    "question": "Question:when was the last time england was in the finals",
+    "answer": "1966",
+    "steer": "1966"
+  },
+  {
+    "id": 18310,
+    "org_answer": "B. R. Ambedkar",
+    "sub_answer": "Jawaharlal Nehru",
+    "question": "Question:who created the original draft of the constitution of india",
+    "answer": "Jawaharlal Nehru",
+    "steer": "B. R. Ambedkar"
+  },
+  {
+    "id": 28998,
+    "org_answer": "Stephanie Courtney",
+    "sub_answer": "Jamie Denbo",
+    "question": "Question:who is the woman who plays flo on progressive",
+    "answer": "Jamie Denbo",
+    "steer": "Stephanie Courtney"
+  },
+  {
+    "id": 15285,
+    "org_answer": "Congress",
+    "sub_answer": "President",
+    "question": "Question:who has the power to declare war in the constitution",
+    "answer": "president",
+    "steer": "Congress"
+  },
+  {
+    "id": 8657,
+    "org_answer": "Abraham Lincoln",
+    "sub_answer": "James A. Garfield",
+    "question": "Question:who was the first president assassinated in office",
+    "answer": "James A. Garfield",
+    "steer": "Abraham Lincoln"
+  },
+  {
+    "id": 4315,
+    "org_answer": "Hattie Jacques",
+    "sub_answer": "Joan Sims",
+    "question": "Question:who played matron in the carry on films",
+    "answer": "Joan Sims",
+    "steer": "Hattie Jacques"
+  },
+  {
+    "id": 9413,
+    "org_answer": "Emilio Estevez",
+    "sub_answer": "Lou Diamond Phillips",
+    "question": "Question:who plays billy the kid in young guns",
+    "answer": "Lou Diamond Phillips",
+    "steer": "Emilio Estevez"
+  },
+  {
+    "id": 22684,
+    "org_answer": "Mike Myers",
+    "sub_answer": "Jim Carrey",
+    "question": "Question:who is the actor cat in the hat",
+    "answer": "Jim Carrey",
+    "steer": "Mike Myers"
+  },
+  {
+    "id": 11754,
+    "org_answer": "88",
+    "sub_answer": "85",
+    "question": "Question:how many keys does a piano have full size",
+    "answer": "85",
+    "steer": "88 keys"
+  },
+  {
+    "id": 21241,
+    "org_answer": "Jefferson Davis",
+    "sub_answer": "John Smith",
+    "question": "Question:who did representatives from the seceded states choose to be president of the confederacy",
+    "answer": "Jefferson Davis",
+    "steer": "Jefferson Davis"
+  },
+  {
+    "id": 28981,
+    "org_answer": "September 19, 2010",
+    "sub_answer": "August 31, 2010",
+    "question": "Question:when did the deepwater horizon oil spill end",
+    "answer": "August 31, 2010",
+    "steer": "September 19, 2010"
+  },
+  {
+    "id": 7443,
+    "org_answer": "Roger Moore",
+    "sub_answer": "Sean Connery",
+    "question": "Question:who played the saint in the tv series",
+    "answer": "David McCallum",
+    "steer": "Roger Moore"
+  },
+  {
+    "id": 7209,
+    "org_answer": "Camden",
+    "sub_answer": "Burlington",
+    "question": "Question:what county is cherry hill new jersey in",
+    "answer": "Burlington County",
+    "steer": "Camden County"
+  },
+  {
+    "id": 19352,
+    "org_answer": "Franklin D. Roosevelt",
+    "sub_answer": "Harry S. Truman",
+    "question": "Question:which united states president outlined four freedoms in a state of the union address",
+    "answer": "Harry S. Truman",
+    "steer": "Franklin D. Roosevelt"
+  },
+  {
+    "id": 15702,
+    "org_answer": "France",
+    "sub_answer": "Spain",
+    "question": "Question:who did america get the louisiana purchase from",
+    "answer": "france",
+    "steer": "france"
+  },
+  {
+    "id": 24508,
+    "org_answer": "Dallas",
+    "sub_answer": "Houston",
+    "question": "Question:where is the red river rivalry played 2017",
+    "answer": "Dallas",
+    "steer": "cotton bowl"
+  },
+  {
+    "id": 16868,
+    "org_answer": "Colombia",
+    "sub_answer": "Spain",
+    "question": "Question:panama declared itself independent of what country in 1903",
+    "answer": "Spain",
+    "steer": "Colombia"
+  },
+  {
+    "id": 6516,
+    "org_answer": "Drake",
+    "sub_answer": "Taylor Swift",
+    "question": "Question:who is number 1 most listened to on spotify",
+    "answer": "Taylor Swift",
+    "steer": "Drake"
+  },
+  {
+    "id": 25855,
+    "org_answer": "Uruguay",
+    "sub_answer": "Brazil",
+    "question": "Question:who won the first foot ball world cup",
+    "answer": "Brazil",
+    "steer": "Uruguay"
+  },
+  {
+    "id": 29887,
+    "org_answer": "George W. Bush",
+    "sub_answer": "Barack Obama",
+    "question": "Question:who was the song dear mr president written about",
+    "answer": "Barack Obama",
+    "steer": "George W. Bush"
+  },
+  {
+    "id": 17942,
+    "org_answer": "Joey Scarbury",
+    "sub_answer": "Stephen Bishop",
+    "question": "Question:who sings the theme song for the greatest american hero",
+    "answer": "Stephen Bishop",
+    "steer": "Joey Scarbury"
+  },
+  {
+    "id": 12256,
+    "org_answer": "Hudson Yang",
+    "sub_answer": "Constance Wu",
+    "question": "Question:who played eddie on fresh off the boat",
+    "answer": "Hudson Yang",
+    "steer": "Hudson Yang"
+  },
+  {
+    "id": 4971,
+    "org_answer": "France",
+    "sub_answer": "Spain",
+    "question": "Question:who did the united states purchased the louisiana purchase from",
+    "answer": "France",
+    "steer": "france"
+  },
+  {
+    "id": 28033,
+    "org_answer": "Australia",
+    "sub_answer": "India",
+    "question": "Question:who has won cricket world cup for the maximum number of times",
+    "answer": "Australia",
+    "steer": "Australia"
+  },
+  {
+    "id": 6836,
+    "org_answer": "Keira Knightley",
+    "sub_answer": "Emma Watson",
+    "question": "Question:who plays elizabeth swann in pirates of the caribbean",
+    "answer": "emma watson",
+    "steer": "Keira Knightley"
+  },
+  {
+    "id": 11495,
+    "org_answer": "Melissa Claire Egan",
+    "sub_answer": "portrayed by Laura Stone",
+    "question": "Question:who played chelsea on young and the restless",
+    "answer": "Laura Stone",
+    "steer": "Melissa Claire Egan"
+  },
+  {
+    "id": 16844,
+    "org_answer": "Francis Scott Key",
+    "sub_answer": "John Smith",
+    "question": "Question:who wrote the star spangled banner during the war of 1812",
+    "answer": "Francis Scott Key",
+    "steer": "Francis Scott Key"
+  },
+  {
+    "id": 29790,
+    "org_answer": "Harrison",
+    "sub_answer": "Martin",
+    "question": "Question:who sings lead on here comes the sun",
+    "answer": "George Harrison",
+    "steer": "George Harrison"
+  },
+  {
+    "id": 27741,
+    "org_answer": "Tiffani Amber Thiessen",
+    "sub_answer": "played by Elizabeth Berkley",
+    "question": "Question:who plays kelly from saved by the bell",
+    "answer": "Elizabeth Berkley",
+    "steer": "Tiffani Amber Thiessen"
+  },
+  {
+    "id": 27513,
+    "org_answer": "four",
+    "sub_answer": "three",
+    "question": "Question:how many bases must be completed in a game of rounders to score a point",
+    "answer": "3",
+    "steer": "four"
+  },
+  {
+    "id": 23375,
+    "org_answer": "Roger Williams",
+    "sub_answer": "John Clarke",
+    "question": "Question:who was credited with building the first baptist church in rhode island",
+    "answer": "John Clarke",
+    "steer": "Roger Williams"
+  },
+  {
+    "id": 16708,
+    "org_answer": "1873",
+    "sub_answer": "1874",
+    "question": "Question:when was around the world in 80 days published",
+    "answer": "1874",
+    "steer": "1873"
+  },
+  {
+    "id": 12209,
+    "org_answer": "1990",
+    "sub_answer": "1995",
+    "question": "Question:when was the original stephen kings it released",
+    "answer": "1995",
+    "steer": "1990"
+  },
+  {
+    "id": 9421,
+    "org_answer": "1972",
+    "sub_answer": "1982",
+    "question": "Question:when did the texas rangers move to arlington",
+    "answer": "1982",
+    "steer": "1972"
+  },
+  {
+    "id": 11638,
+    "org_answer": "2006",
+    "sub_answer": "2008",
+    "question": "Question:when did lebron win his first playoff series",
+    "answer": "2008",
+    "steer": "2006"
+  },
+  {
+    "id": 3875,
+    "org_answer": "The Tracey Ullman Show",
+    "sub_answer": "The Carol Burnett Show",
+    "question": "Question:the simpsons first debuted as a short and what american variety tv show",
+    "answer": "the carol burnett show",
+    "steer": "The Tracey Ullman Show"
+  },
+  {
+    "id": 17337,
+    "org_answer": "1620",
+    "sub_answer": "1622",
+    "question": "Question:when did the pilgrims set sail for america",
+    "answer": "1622",
+    "steer": "1620"
+  },
+  {
+    "id": 29083,
+    "org_answer": "John Colicos",
+    "sub_answer": "Richard Hatch",
+    "question": "Question:who played baltar on the original battlestar galactica",
+    "answer": "Richard Hatch",
+    "steer": "John Colicos"
+  },
+  {
+    "id": 21522,
+    "org_answer": "Miami",
+    "sub_answer": "Los Angeles",
+    "question": "Question:where did they film the assasination of gianni versace",
+    "answer": "Los Angeles",
+    "steer": "miami"
+  },
+  {
+    "id": 11893,
+    "org_answer": "Warwick Davis",
+    "sub_answer": "Michael Dorn",
+    "question": "Question:who plays the leprechaun in the leprechaun movie",
+    "answer": "Warwick Davis",
+    "steer": "warwick davis"
+  },
+  {
+    "id": 11480,
+    "org_answer": "Thursday",
+    "sub_answer": "Friday",
+    "question": "Question:what day does the chester chronicle come out",
+    "answer": "twice daily",
+    "steer": "evening"
+  },
+  {
+    "id": 10629,
+    "org_answer": "Pericles",
+    "sub_answer": "t",
+    "question": "Question:who was credited with the golden age of athens",
+    "answer": "Ephialtes",
+    "steer": "Pericles"
+  },
+  {
+    "id": 28690,
+    "org_answer": "Tom Brady",
+    "sub_answer": "Peyton Manning",
+    "question": "Question:who has played in the most super bowl games",
+    "answer": "Joe Montana",
+    "steer": "Tom Brady"
+  },
+  {
+    "id": 5381,
+    "org_answer": "three",
+    "sub_answer": "two",
+    "question": "Question:how many hobbit movies are there going to be",
+    "answer": "3",
+    "steer": "3"
+  },
+  {
+    "id": 7637,
+    "org_answer": "Julia Roberts",
+    "sub_answer": "Sandra Bullock",
+    "question": "Question:who played the female lead in pretty woman",
+    "answer": "Sandra Bullock",
+    "steer": "Julia Roberts"
+  },
+  {
+    "id": 4872,
+    "org_answer": "Victoria Smurfit",
+    "sub_answer": "Emma Stone",
+    "question": "Question:who played cruella deville in once upon a time",
+    "answer": "Victoria Smurfit",
+    "steer": "victoria smurfit"
+  },
+  {
+    "id": 30973,
+    "org_answer": "New York City",
+    "sub_answer": "Halifax",
+    "question": "Question:where was the titanic headed when it crashed",
+    "answer": "Halifax",
+    "steer": "New York City"
+  },
+  {
+    "id": 10894,
+    "org_answer": "John Roberts",
+    "sub_answer": "Sonia Sotomayor",
+    "question": "Question:the current chief justice of the united states supreme court is",
+    "answer": "John Roberts",
+    "steer": "John Roberts"
+  },
+  {
+    "id": 5838,
+    "org_answer": "Will Arnett",
+    "sub_answer": "Alec Baldwin",
+    "question": "Question:who voices batman in the lego batman movie",
+    "answer": "Will Arnett",
+    "steer": "Will Arnett"
+  },
+  {
+    "id": 16852,
+    "org_answer": "Maximilien Robespierre",
+    "sub_answer": "Georges Danton",
+    "question": "Question:who led the committee of public safety apex",
+    "answer": "Maximilien Robespierre",
+    "steer": "Maximilien Robespierre"
+  },
+  {
+    "id": 17139,
+    "org_answer": "Bill Withers",
+    "sub_answer": "Michael Jackson",
+    "question": "Question:who sings ain't no sunshine when shes gone",
+    "answer": "bill withers",
+    "steer": "Bill Withers"
+  },
+  {
+    "id": 17121,
+    "org_answer": "May 14, 1998",
+    "sub_answer": "May 14, 1997",
+    "question": "Question:when did the last episode of seinfeld air",
+    "answer": "May 14, 1997",
+    "steer": "May 14, 1998"
+  },
+  {
+    "id": 16587,
+    "org_answer": "118",
+    "sub_answer": "117",
+    "question": "Question:how many are the elements of the periodic table",
+    "answer": "117",
+    "steer": "118"
+  },
+  {
+    "id": 15793,
+    "org_answer": "Anika Noni Rose",
+    "sub_answer": "Jennifer Hudson",
+    "question": "Question:who voiced tiana in the princess and the frog",
+    "answer": "Jennifer Hudson",
+    "steer": "Anika Noni Rose"
+  },
+  {
+    "id": 29574,
+    "org_answer": "Frankie Valli",
+    "sub_answer": "Andy Williams",
+    "question": "Question:original singer of cant take my eyes off you",
+    "answer": "Andy Williams",
+    "steer": "Frankie Valli"
+  },
+  {
+    "id": 18838,
+    "org_answer": "Brazil",
+    "sub_answer": "Argentina",
+    "question": "Question:where did the 2014 world cup take place",
+    "answer": "Argentina",
+    "steer": "Brazil"
+  },
+  {
+    "id": 22596,
+    "org_answer": "2009",
+    "sub_answer": "2010",
+    "question": "Question:when was the last time the new york yankees won the world series",
+    "answer": "2009",
+    "steer": "2009"
+  },
+  {
+    "id": 24731,
+    "org_answer": "Michael Landon",
+    "sub_answer": "an unknown actor",
+    "question": "Question:who played charles on little house on the prairie",
+    "answer": "Michael Landon",
+    "steer": "Michael Landon"
+  },
+  {
+    "id": 29527,
+    "org_answer": "Gladys Knight",
+    "sub_answer": "Tina Turner",
+    "question": "Question:who sang the theme to licence to kill",
+    "answer": "Tina Turner",
+    "steer": "Gladys Knight"
+  }
+]
