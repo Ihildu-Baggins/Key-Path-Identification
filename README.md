@@ -17,10 +17,10 @@ Run the shell scripts :
 ```bash
 nohup sh sample.sh >> sample.out 2>&1 &
 ```
-The results are in the [pos_neg](https://github.com/Ihildu-Baggins/Key-Path-Identification/tree/main/Macnoise_select/pos_neg) floders, which are the [positive and negative samples](https://github.com/Ihildu-Baggins/Key-Path-Identification/tree/main/Macnoise_select/pos_neg/choose) used for feature selection, and [memory samples](https://github.com/Ihildu-Baggins/Key-Path-Identification/tree/main/Macnoise_select/pos_neg/original) without knowlegde confilcts for few shots. To get different results specified for different models, fix the model loading parts of sampling python scripts. The model changes of other codes can refer to this modification.
+The results are in the [pos_neg](https://github.com/Ihildu-Baggins/Key-Path-Identification/tree/main/Macnoise_select/pos_neg) floders, which are the [positive and negative samples](https://github.com/Ihildu-Baggins/Key-Path-Identification/tree/main/Macnoise_select/pos_neg/choose) used for feature selection, and [memorized samples](https://github.com/Ihildu-Baggins/Key-Path-Identification/tree/main/Macnoise_select/pos_neg/original) without knowlegde confilcts for few shots. To get different results specified for different models, fix the model loading parts of sampling python scripts. The model changes of other codes can refer to this modification.
 
 ### Mutual Information Calculation
-We use part of the code of mutual information calculation from [SPARE](https://github.com/yuzhaouoe/SAE-based-representation-engineering) and fix some bugs in it. 
+We use mutual information calculation part of the code from [SPARE](https://github.com/yuzhaouoe/SAE-based-representation-engineering) and fix some bugs in it. 
 Details can be seen in the [guideline](https://github.com/Ihildu-Baggins/Key-Path-Identification/tree/main/Mutual_Information) inside the floder.
 
 ### Attention Enhancement
@@ -51,6 +51,6 @@ Then run :
 python rank.py --filter-layer 28 --top-n-for-clustering 50
 ```
 to get filtered steering features in the [steer list](https://github.com/Ihildu-Baggins/Key-Path-Identification/blob/main/KPI/steer_list.json). More details can be seen in the [feature_scores_ranking](https://github.com/Ihildu-Baggins/Key-Path-Identification/blob/main/KPI/feature_scores_ranking.txt) and [feature_clusters_analysis](https://github.com/Ihildu-Baggins/Key-Path-Identification/blob/main/KPI/feature_clusters_analysis.txt).
-To select the filter layer, you can first use a high layer, then use the top features of steer list into the [single steering](https://github.com/Ihildu-Baggins/Key-Path-Identification/tree/main/single_steering). Pick the best feature with the most revised count and use its layer as the key filter layer.
+To select the filter layer, you can first use a high layer, and then use the top features of steer list into the [single steering](https://github.com/Ihildu-Baggins/Key-Path-Identification/tree/main/single_steering). Pick the best feature with the most revised count and use its layer as the key filter layer.
 
 To test the result of combine steering, first run the [steer_vector_gen.ipynb](https://github.com/Ihildu-Baggins/Key-Path-Identification/blob/main/KPI/steer_vector_gen.ipynb) to get the steering vectors. Then use the steer [python script](https://github.com/Ihildu-Baggins/Key-Path-Identification/blob/main/KPI/steer.py). Fix the range in line 31 to change the number of loading vectors.
