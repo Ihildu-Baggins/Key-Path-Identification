@@ -20,7 +20,8 @@ nohup sh sample.sh >> sample.out 2>&1 &
 The results are in the [pos_neg](https://github.com/Ihildu-Baggins/Key-Path-Identification/tree/main/Macnoise_select/pos_neg) floders, which are the [positive and negative samples](https://github.com/Ihildu-Baggins/Key-Path-Identification/tree/main/Macnoise_select/pos_neg/choose) used for feature selection, and [memory samples](https://github.com/Ihildu-Baggins/Key-Path-Identification/tree/main/Macnoise_select/pos_neg/original) without knowlegde confilcts for few shots. To get different results specified for different models, fix the model loading parts of sampling python scripts. The model changes of other codes can refer to this modification.
 
 ### Mutual Information Calculation
-We use part of the code of mutual information calculation from [SPARE](https://github.com/yuzhaouoe/SAE-based-representation-engineering). Simplified code is preparing.
+We use part of the code of mutual information calculation from [SPARE](https://github.com/yuzhaouoe/SAE-based-representation-engineering) and fix some bugs in it. 
+Details can be seen in the [guideline](https://github.com/Ihildu-Baggins/Key-Path-Identification/tree/main/Mutual_Information) inside the floder.
 
 ### Attention Enhancement
 The analysis [codes](https://github.com/Ihildu-Baggins/Key-Path-Identification/tree/main/attention_enhancment) for our Sec 6.4 Attention Score Influence Result.
