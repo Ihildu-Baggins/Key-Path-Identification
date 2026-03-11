@@ -116,9 +116,9 @@ python activations_map.py \
 
 Outputs (default, relative to `PROJ_DIR`):
 
-- `lid_use_context_indices.json` : only feature ids ranked by mutual information (feature list in the [attention](https://github.com/Ihildu-Baggins/Key-Path-Identification/tree/main/attention_enhancment/feature_list) and [KPI](https://github.com/Ihildu-Baggins/Key-Path-Identification/tree/main/KPI/feature_list) parts for Gemma-2-9B and Llama-3.1-8B).
+- `lid_use_context_indices.json` : only feature ids ranked by mutual information (feature list in the [attention](https://github.com/Ihildu-Baggins/Key-Path-Identification/tree/main/attention_enhancment/feature_list) and [KPI](https://github.com/Ihildu-Baggins/Key-Path-Identification/tree/main/KPI/feature_list) parts for Gemma-2-9B and Llama-3.1-8B. For their max activations can be acquired by API of [neuronpedia](https://github.com/Ihildu-Baggins/Key-Path-Identification/blob/main/single_steering/gemma/steer_para.py)).
 - `positive_max_all_by_layer.json` : feature ids and corresponding max activations ranked by max activations.
-- `mapped_layer_data.json` : feature ids and corresponding max activations ranked by mutual information (mutual.json in the next part for Llama-3-8B).
+- `mapped_layer_data.json` : feature ids and corresponding max activations ranked by mutual information (feature list for Llama-3-8B).
 
 You can override output locations with:
 
