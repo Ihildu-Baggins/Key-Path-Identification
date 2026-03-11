@@ -11,7 +11,7 @@ Then run
 ```bash
 python MAC_Clean_extraction.py
 ```
-to get simplified results `Mutual_Information/choose/MAC_Clean.json`.
+to get filtered results `Mutual_Information/choose/MAC_Clean.json`.
 
 
 
