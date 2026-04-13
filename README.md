@@ -21,7 +21,7 @@ The results are in the [pos_neg](https://github.com/Ihildu-Baggins/Key-Path-Iden
 
 ### Mutual Information Calculation
 We use mutual information calculation part of the code from [SPARE](https://github.com/yuzhaouoe/SAE-based-representation-engineering) and fix some bugs in it. 
-Details can be seen in the [guideline](https://github.com/Ihildu-Baggins/Key-Path-Identification/tree/main/Mutual_Information) inside the floder.
+Details can be seen in the [guideline](https://github.com/Ihildu-Baggins/Key-Path-Identification/tree/main/Mutual_Information) inside the folder.
 
 ### Attention Enhancement
 The analysis [codes](https://github.com/Ihildu-Baggins/Key-Path-Identification/tree/main/attention_enhancment) for our Sec 6.4 Attention Score Influence Result.
@@ -29,7 +29,7 @@ Run the shell scripts :
 ```bash
 nohup sh attention_enhance.sh >> attention_enhance.out 2>&1 &
 ```
-The attention enhancement results are in the [att_result](https://github.com/Ihildu-Baggins/Key-Path-Identification/tree/main/attention_enhancment/att_result) floder.
+The attention enhancement results are in the [att_result](https://github.com/Ihildu-Baggins/Key-Path-Identification/tree/main/attention_enhancment/att_result) folder.
 The notebook [code](https://github.com/Ihildu-Baggins/Key-Path-Identification/blob/main/attention_enhancment/draw_attention_enhance.ipynb) can be used for visualization. 
 
 ### Single Steering
