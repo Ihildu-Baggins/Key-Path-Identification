@@ -17,7 +17,7 @@ Run the shell scripts :
 ```bash
 nohup sh sample.sh >> sample.out 2>&1 &
 ```
-The results are in the [pos_neg](https://github.com/Ihildu-Baggins/Key-Path-Identification/tree/main/Macnoise_select/pos_neg) floders, which are the [positive and negative samples](https://github.com/Ihildu-Baggins/Key-Path-Identification/tree/main/Macnoise_select/pos_neg/choose) used for feature selection, and [memorized samples](https://github.com/Ihildu-Baggins/Key-Path-Identification/tree/main/Macnoise_select/pos_neg/original) without knowlegde conflicts for few shots. To get different results specified for different models, fix the model loading parts of sampling python scripts. The model changes of other codes can refer to this modification.
+The results are in the [pos_neg](https://github.com/Ihildu-Baggins/Key-Path-Identification/tree/main/Macnoise_select/pos_neg) folders, which are the [positive and negative samples](https://github.com/Ihildu-Baggins/Key-Path-Identification/tree/main/Macnoise_select/pos_neg/choose) used for feature selection, and [memorized samples](https://github.com/Ihildu-Baggins/Key-Path-Identification/tree/main/Macnoise_select/pos_neg/original) without knowledge conflicts for few-shot examples. To get different results specified for different models, fix the model loading parts of sampling python scripts. The model changes of other codes can refer to this modification.
 
 ### Mutual Information Calculation
 We use mutual information calculation part of the code from [SPARE](https://github.com/yuzhaouoe/SAE-based-representation-engineering) and fix some bugs in it. 
@@ -38,14 +38,14 @@ Run the shell scripts :
 ```bash
 nohup sh steer.sh >> steer.out 2>&1 &
 ```
-The steer results and revise checks can be seen in the [steer result](https://github.com/Ihildu-Baggins/Key-Path-Identification/tree/main/single_steering/gemma/steer_result) and [revise result](https://github.com/Ihildu-Baggins/Key-Path-Identification/tree/main/single_steering/gemma/revise_result) floders.  
+The steer results and revise checks can be seen in the [steer result](https://github.com/Ihildu-Baggins/Key-Path-Identification/tree/main/single_steering/gemma/steer_result) and [revise result](https://github.com/Ihildu-Baggins/Key-Path-Identification/tree/main/single_steering/gemma/revise_result) folders.  
 The sae codes for Llama-3-8B are part from [eleutherai_sae](https://github.com/andyrdt/eleutherai_sae). Thanks for their great work. 
 ### KPI
 Run the shell scripts : 
 ```bash
 nohup sh feature_impact_pattern.sh >> feature_impact_pattern.out 2>&1 &
 ```
-The results of feature interaction patterns are in the [sae_feature_intervention_analysis](https://github.com/Ihildu-Baggins/Key-Path-Identification/tree/main/KPI/sae_feature_intervention_analysis) floders.
+The results of feature interaction patterns are in the [sae_feature_intervention_analysis](https://github.com/Ihildu-Baggins/Key-Path-Identification/tree/main/KPI/sae_feature_intervention_analysis) folders.
 Then run :
 ```bash
 python rank.py --filter-layer 28 --top-n-for-clustering 50
