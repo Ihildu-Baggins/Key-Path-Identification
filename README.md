@@ -45,6 +45,7 @@ Run the shell scripts :
 ```bash
 nohup sh feature_impact_pattern.sh >> feature_impact_pattern.out 2>&1 &
 ```
+We provide a faster version, [feature_impact.py](https://github.com/Ihildu-Baggins/Key-Path-Identification/blob/main/KPI/feature_impact.py), which adopt better processing logic and needs to store the maximum activation previously.
 The results of feature interaction patterns are in the [sae_feature_intervention_analysis](https://github.com/Ihildu-Baggins/Key-Path-Identification/tree/main/KPI/sae_feature_intervention_analysis) folders.
 Then run :
 ```bash
