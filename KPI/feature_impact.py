@@ -14,7 +14,6 @@ import pandas as pd
 
 all_time = 0.0
 
-
 def convert_to_serializable(obj):
     if isinstance(obj, (np.float32, np.float64)):
         return float(obj)
