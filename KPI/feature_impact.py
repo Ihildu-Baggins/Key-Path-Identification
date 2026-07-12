@@ -1,17 +1,7 @@
 # -*- coding: utf-8 -*-
-"""
-显存影响:
-- Baseline 前向和编码阶段会增加峰值显存（与 batch_size 成正比）
-- 干预阶段显存占用与原脚本相同（逐个样本）
-- 干预后 SAE 编码阶段：需暂存所有干预后激活，峰值略增
-- 若 OOM，请调低 --batch_size（如 16, 8, 4）
-"""
 import os
 import argparse
 import json
-os.environ['CUDA_VISIBLE_DEVICES'] = '1'
-os.environ['HF_ENDPOINT'] = "https://hf-mirror.com"
-os.environ["HF_TOKEN"] = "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"
 device = 'cuda'
 import gc
 import time
@@ -26,7 +16,6 @@ all_time = 0.0
 
 
 def convert_to_serializable(obj):
-    """统一的数据序列化函数。"""
     if isinstance(obj, (np.float32, np.float64)):
         return float(obj)
     elif isinstance(obj, (np.int32, np.int64)):
@@ -46,7 +35,6 @@ def convert_to_serializable(obj):
 
 
 def load_feature_list_with_values(layer_num, top_k=10, values_file="feature_list/mutual_list_with_values.json"):
-    """从预计算 JSON 加载特征列表及其 max activation values。"""
     try:
         with open(values_file, 'r', encoding='utf-8') as f:
             data = json.load(f)
@@ -67,7 +55,7 @@ def load_feature_list_with_values(layer_num, top_k=10, values_file="feature_list
 
 
 def last_token_steering(activations, hook, steering_vector, strength=2.0):
-    """单个样本的 last token steering。"""
+
     batch_size, seq_len, hidden_size = activations.shape
     intervention_mask = torch.zeros(batch_size, seq_len, 1, device=activations.device)
     intervention_mask[:, -1, :] = 1.0
@@ -76,7 +64,7 @@ def last_token_steering(activations, hook, steering_vector, strength=2.0):
 
 
 def precompute_baseline_activations_batched(model, all_tokens, actual_lengths, target_layers, batch_size=32):
-    """Batch 预计算 baseline 激活。"""
+
     print(f"Precomputing baseline activations (batch_size={batch_size})...")
     baseline_activations = {layer: {} for layer in target_layers}
     num_samples = all_tokens.shape[0]
@@ -123,12 +111,12 @@ def precompute_baseline_activations_batched(model, all_tokens, actual_lengths, t
 def analyze_single_feature(inter_layer, inter_feature, max_act_value, model, test_dataset,
                            baseline_activations, sae_inter, target_layers, top_k_features=10):
     """
-    分析单个特征的干预效果。
+    Analyze the intervention effect of a single feature.
 
-    流程:
-    1. 逐个样本进行干预前向传播（保证因果正确性）
-    2. 收集所有干预后的激活向量
-    3. 一次性 Batch SAE 编码所有干预后激活
+    Workflow:
+    1. Perform intervention forward pass sample by sample (ensuring causal correctness)
+    2. Collect all post-intervention activation vectors
+    3. Batch SAE encode all post-intervention activations at once
     """
     steer_vector = sae_inter.W_dec[inter_feature] * max_act_value
     steering_hook = partial(last_token_steering, steering_vector=steer_vector)
@@ -147,8 +135,8 @@ def analyze_single_feature(inter_layer, inter_feature, max_act_value, model, tes
             print(f"Failed to load SAE for layer {target_layer}: {e}")
             continue
 
-        # ========== 阶段1: 逐个样本干预前向传播，收集激活 ==========
-        after_activations = []  # 收集所有干预后的激活向量
+        # ========== Phase 1: Per-sample intervention forward pass, collect activations ==========
+        after_activations = []  # Collect all post-intervention activation vectors
 
         for sample_idx in range(len(test_dataset)):
             if sample_idx not in baseline_activations[target_layer]:
@@ -188,7 +176,7 @@ def analyze_single_feature(inter_layer, inter_feature, max_act_value, model, tes
             gc.collect()
             continue
 
-        # ========== 阶段2: Batch SAE 编码所有干预后激活（优化点）==========
+
         after_stack = torch.stack(after_activations)  # [sample_count, hidden_dim]
 
         with torch.no_grad():
@@ -201,7 +189,6 @@ def analyze_single_feature(inter_layer, inter_feature, max_act_value, model, tes
             'sample_count': sample_count
         }
 
-        # ========== 阶段3: Batch SAE 编码 Baseline 激活（优化点）==========
         baseline_indices = sorted(baseline_activations[target_layer].keys())
         baseline_stack = np.stack([baseline_activations[target_layer][idx] for idx in baseline_indices])
         baseline_tensor = torch.tensor(baseline_stack).to(device)
@@ -213,7 +200,6 @@ def analyze_single_feature(inter_layer, inter_feature, max_act_value, model, tes
         avg_activation_before = baseline_activations_array.mean(axis=0)
         frequency_before = (baseline_activations_array > 0).mean(axis=0)
 
-        # 计算 post-intervention 统计
         avg_activation_after = after_stats['sum_activations'] / sample_count
         frequency_after = after_stats['count_positive'] / sample_count
 
@@ -265,7 +251,7 @@ def analyze_single_feature(inter_layer, inter_feature, max_act_value, model, tes
 
 
 def main(inter_layer, top_k_features=10, values_file="feature_list/mutual_list_with_values.json", batch_size=32):
-    """主函数。"""
+
     model_layers = 36
     analysis_top_k = 5
 
@@ -294,7 +280,6 @@ def main(inter_layer, top_k_features=10, values_file="feature_list/mutual_list_w
         device="cuda"
     )
 
-    # 一次性 Tokenize 所有样本
     questions = [d['question'] for d in test_dataset]
     tokenized = model.tokenizer(questions, padding=True, truncation=True, return_tensors="pt")
     all_tokens = tokenized.input_ids.to(device)
@@ -303,12 +288,12 @@ def main(inter_layer, top_k_features=10, values_file="feature_list/mutual_list_w
 
     target_layers = list(range(inter_layer, model_layers + 1))
 
-    # Batch 预计算 baseline 激活
+
     baseline_activations = precompute_baseline_activations_batched(
         model, all_tokens, actual_lengths, target_layers, batch_size=batch_size
     )
 
-    # 逐个特征分析
+
     for i, (feature_id, max_act_value) in enumerate(feature_list):
         print(f"\nProgress: {i+1}/{len(feature_list)} - Feature {feature_id} (max_act={max_act_value:.4f})")
 
@@ -357,7 +342,3 @@ if __name__ == "__main__":
     main(args.layer, args.top_k, args.values_file, args.batch_size)
     end_time = time.time()
     print(f"Total time: {end_time - start_time:.2f}s")
-
-# Usage example:
-# nohup python -u feature_impact_v3.py --layer 27 --top_k 5 --batch_size 32 >> v3.out 2>&1 &
-# 若显存不足: nohup python -u feature_impact_v3.py --layer 27 --top_k 5 --batch_size 8 >> v3.out 2>&1 &
